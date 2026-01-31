@@ -10,8 +10,8 @@ Our goal is to apply the software engineering principles, architectural patterns
 
 We are:
 
-* **✨ Isabella Ocampo Sanchez**
 * **💫 Isabella Cadavid Posada**
+* **✨ Isabella Ocampo Sanchez**
 * **🔹 Juan Manuel Hernandez Martelo**
 * **🌟 Wendy Vanessa Atehortua Chaverra**
 
