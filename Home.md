@@ -6,7 +6,7 @@ We are a team of **four Systems Engineering students** currently in our **4th se
 
 Our goal is to apply the software engineering principles, architectural patterns, and technical skills acquired during our studies to solve a real-world problem: optimizing the vehicle flow and parking management within the university campus.
 
-### 👥 The Team
+### 👥👥 The Team
 
 We are:
 
