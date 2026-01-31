@@ -63,7 +63,52 @@ We have specific rules for contact details in the Administrative table:
 * **/availableCapacity:** This is a derived attribute, identified by the slash symbol (`/`). This value is not typed manually. The system calculates it automatically in real-time by taking the `totalCapacity` and subtracting the currently "Occupied" spaces.
 
 
-
-
-
 ## Deployment Diagram
+To ensure a robust physical architecture, we designed a Deployment Diagram. This diagram acts like a map for our hardware and software distribution. It defines the physical nodes—such as the Students' Smartphones, Guard Tablets, and Servers—and shows how the software artifacts are deployed on them. This structure helps us understand the network topology and communication protocols required for real-time updates.
+
+[Deployment Diagram](https://mermaid.ai/d/888a19b8-512b-4969-89cb-73ffbfd8851c)
+
+Deployment Specifications
+
+**1. User Device (Student/Staff Smartphone)**
+This represents the personal mobile devices used by the university community.
+
+* Artifact: Parking Client App.
+
+* Function: It allows users to view the real-time status of parking zones.
+
+* Goal: To fulfill the vision of reducing traffic by checking availability before arriving.
+
+**2. Admin Device (Guard Tablet/PDA)** 
+This is the hardware used by the security guards located at the parking lot entrances.
+
+* Artifact: Admin Update Module.
+
+* Function: It provides the interface for the Administrator to register state changes (e.g., "Occupied", "Available").
+
+* Relationship: It sends manual Update Parking Space records to the server.
+
+**3. Application Server** 
+This is the central server where the business logic resides.
+
+ * Artifact: Parking System API.
+
+ * Artifact: Capacity Calculator. This specific component handles the logic for the derived attribute /availableCapacity, automatically calculating free spots based on total capacity minus occupied spaces.
+
+* Relationship: It acts as the bridge between the user interfaces and the database.
+
+**4. Database Server**
+This node is dedicated to data persistence to ensure security and performance.
+
+ * Artifact: Parking DBMS (Database Management System).
+
+ * Function: It stores all the entities defined in the Domain Model, including historical logs of Update Parking Space.
+
+---
+
+Technical Communication Details
+Communication Protocols To ensure secure and efficient data transfer between nodes, we established specific protocols:
+
+* HTTP/JSON (Client to Server): Both the User and Admin devices communicate with the Application Server using standard HTTP requests, exchanging data in JSON format for lightweight transmission.
+
+* JDBC/SQL (Server to Database): The Application Server connects to the Database Server using a direct JDBC connection to execute SQL queries for retrieving and saving parking states.
