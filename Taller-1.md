@@ -12,51 +12,15 @@ This page outlines the core functionalities of the Parking EAFIT P1 system from 
 
 * US-04
 
-US-01: 
-
-Visual Reference
-
-US-02: 
-
-Visual Reference
-
-US-03: 
-
-Visual Reference
-
-US-04: 
-
-Visual Reference
-
-
-## 📌US 08 – Approximate Waiting Time in Line
+## 📌US 01 – Approximate Waiting Time in Line
 
 **As a parking lot user**  
 I want to know the estimated waiting time in the entry queue  
 So that I can make informed decisions before entering the campus.
 
 ---
-**Acceptance Criteria**
 
-- The system estimates the waiting time based on vehicular flow.  
-- The information is displayed clearly to the user.  
-- The estimation helps the user decide whether to enter the campus or not.
-
----
-
-**Priority (MoSCoW)** 
-
-Should Have
-
----
-
-**Sprint** 
-
-Backlog
-
----
-
-**Project Description** 
+**Description** 
 
 This feature is part of the Parking EAFIT project and allows users to **view the estimated waiting time** at campus parking lots.  
 The estimation helps users decide whether to enter the campus based on current vehicle flow.  
