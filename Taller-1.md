@@ -36,8 +36,7 @@ I want to know the estimated waiting time in the entry queue
 So that I can make informed decisions before entering the campus.
 
 ---
-
-## Acceptance Criteria
+**Acceptance Criteria**
 
 - The system estimates the waiting time based on vehicular flow.  
 - The information is displayed clearly to the user.  
@@ -45,24 +44,26 @@ So that I can make informed decisions before entering the campus.
 
 ---
 
-## Priority (MoSCoW)
+**Priority (MoSCoW)** 
 
-**Should Have**
-
----
-
-## Sprint
-
-**Backlog**
+Should Have
 
 ---
 
-## Project Description
+**Sprint** 
+
+Backlog
+
+---
+
+**Project Description** 
 
 This feature is part of the Parking EAFIT project and allows users to **view the estimated waiting time** at campus parking lots.  
 The estimation helps users decide whether to enter the campus based on current vehicle flow.  
 
-### How It Works
+--- 
+
+**How It Works** 
 
 - Each parking lot shows its image and estimated waiting time in minutes.  
 - Colors indicate the waiting time: **green = low**, **red = high**.  
@@ -70,12 +71,13 @@ The estimation helps users decide whether to enter the campus based on current v
 
 ---
 
-## Screenshot / Example View
+**Screenshot / Example View** 
 
 
 ---
 
-## How to Run Locally
+**How to Run Locally** 
+
 
 1. Clone the repository and switch to the `IsaC` branch:
 
