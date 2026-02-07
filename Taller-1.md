@@ -102,4 +102,4 @@ The free space's with help users to know lots on the parkings of the university
 
 **Screenshot / Example View** 
 
-![Homepage Preview](https://github.com/Nandez117/timeparkingproject/raw/IsaC/estimatedTime/static/estimatedTime/homepage_preview.png)
+<img width="950" height="442" alt="Captura de pantalla 2026-02-07 132944" src="https://github.com/user-attachments/assets/7df69427-4aed-4103-b2e7-2534dfca2556" />
