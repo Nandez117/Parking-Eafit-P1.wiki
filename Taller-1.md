@@ -75,3 +75,31 @@ python manage.py runserver
 Open a browser and go to:
 
 http://127.0.0.1:8000/
+```
+
+## 📌US 02 – General availability check before admission
+
+**As a member if the university community**  
+I want to chech parking availability before entering the campus
+So that I can avoid congestion at the gatehouses and find a space quickly
+
+---
+
+**Description** 
+
+This feature is part of the Parking EAFIT project and allows users to **view the available slots** at campus parking lots.  
+The free space's with help users to know lots on the parkings of the university
+
+--- 
+
+**How It Works** 
+
+- Each parking lot shows its image and available slots.  
+- Colors indicate the waiting time: **green = high**, **red = low**.  
+- The system dynamically show's the availability from each parking lot.
+
+---
+
+**Screenshot / Example View** 
+
+![Homepage Preview](https://github.com/Nandez117/timeparkingproject/raw/IsaC/estimatedTime/static/estimatedTime/homepage_preview.png)
