@@ -29,10 +29,7 @@ US-04:
 Visual Reference
 
 
-
-# US 08 – Approximate Waiting Time in Line
-
-## User Story
+## 📌US 08 – Approximate Waiting Time in Line
 
 **As a parking lot user**  
 I want to know the estimated waiting time in the entry queue  
