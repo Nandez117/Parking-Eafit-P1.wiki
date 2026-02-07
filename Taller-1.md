@@ -79,7 +79,7 @@ http://127.0.0.1:8000/
 
 ## 📌US 02 – General availability check before admission
 
-**As a member if the university community**  
+**As a member of the university community**  
 I want to chech parking availability before entering the campus
 So that I can avoid congestion at the gatehouses and find a space quickly
 
