@@ -37,6 +37,7 @@ The estimation helps users decide whether to enter the campus based on current v
 
 **Screenshot / Example View** 
 
+![Homepage Preview](https://github.com/Nandez117/timeparkingproject/raw/IsaC/estimatedTime/static/estimatedTime/homepage_preview.png)
 
 ---
 
