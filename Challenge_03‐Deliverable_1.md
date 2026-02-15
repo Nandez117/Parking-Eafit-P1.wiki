@@ -149,8 +149,15 @@ Cognitive Load: The average driver arrives at the university with high levels of
 * FR17.	While the user is logged into the system, the system shall allow navigation between the available main functions through the primary menu interface within 2 clicks.
 * FR18. 	When the user selects an option from the main menu, the system shall display the corresponding function screen within 2 seconds.
 * FR19.	When the Student requests parking zones ordered by availability, the system shall sort the list of zones in ascending order based on occupancy percentage and display the zone with the lowest occupancy first.
+* FR20. While the user is viewing the parking grid, the system shall display a “Report Discrepancy” button for each parking. 
+
 
 ### 3.2 Usability Requirements
+* UR01. The system shall use consistent terminology across all screens for parking-related concepts.
+* UR02. The system shall apply a predefined color palette consistently across all application pages.
+* UR03. When the user is in any submenu, the system shall provide a “Home” button that returns the user to the main dashboard in one click or tap.
+* UR04. After the user submits a discrepancy report, the system shall display a confirmation message indicating successful submission.
+* UR05. When displaying color-coded parking status, the system shall provide an alternative textual indicator for accessibility purposes.
 
 ### 3.3 Logical Database Requirements
 
