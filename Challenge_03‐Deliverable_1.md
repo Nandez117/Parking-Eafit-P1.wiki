@@ -154,6 +154,18 @@ Cognitive Load: The average driver arrives at the university with high levels of
 
 ### 3.3 Logical Database Requirements
 
+* LDR01. When a new administrative user is registered, the system shall store a record in the Administrative entity containing the attributes: idAdministrative, username, password, email, phone, role, and lastLogin.
+* LDR02. The system shall ensure that the email attribute in the Administrative entity is unique across all records.
+* LDR03. The system shall ensure that the idAdministrative attribute in the Administrative entity is unique across all records.
+* LDR04. The system shall grant read-only access to parking availability data to users assigned the Driver role.
+* LDR05. The system shall grant read and write access to all database records to users assigned the Administrator role.
+* LDR06. The system shall ensure that each parking space record contains only one active status free", "occupied", or "out of service" value at any given time.
+* LDR7. The system shall update the stored status of a parking space immediately after receiving a valid sensor input.
+* LDR8. The system shall ensure that each parking zone is associated with exactly one parking lot.
+* LDR9. The system shall ensure that each parking space references exactly one vehicle type record.
+* LDR10. The system shall associate each UpdateParkingSpace record with exactly one Administrative user.
+
+
 ### 3.4 Constraints
 
 ## 📌 VIDEO
