@@ -74,7 +74,7 @@ The system is designed for three different groups of users, each with different 
 * Constraints: They operate under time pressure (the "Stressed Driver" profile). They do not like slow or difficult apps because they usually use the app while looking for parking or right before leaving home.
 * Accessibility Needs: Direct. The app needs to be easy to read quickly (big icons, clear colors) so it does not distract them while driving.
 
-**2. Security and Operations Staff (Guards)**
+**2. Security and Operations Staff (Administrative)**
 
 * Profile: Staff in charge of parking logistics.
 * Education: High school or technical education.
