@@ -64,7 +64,67 @@ The Parking EAFIT P1 system is a web-based solution designed to streamline the p
 
 ### 1.3 User Characteristics
 
+The system is designed for three different groups of users, each with different skills and needs:
+
+**1. EAFIT Community Drivers (Students, Professors, and Employees)**
+
+* Profile: Men and women between 17 and 70 years old.
+* Education: University students (undergraduate and graduate) and professionals.
+* Tech Experience: High. They use mobile phones often. They are very familiar with fast touch screens.
+* Constraints: They operate under time pressure (the "Stressed Driver" profile). They do not like slow or difficult apps because they usually use the app while looking for parking or right before leaving home.
+* Accessibility Needs: Direct. The app needs to be easy to read quickly (big icons, clear colors) so it does not distract them while driving.
+
+**2. Security and Operations Staff (Guards)**
+
+* Profile: Staff in charge of parking logistics.
+* Education: High school or technical education.
+* Tech Experience: Variable (Low to Medium). They need very little training to use the system.
+* Constraints: Their main job is controlling physical traffic, not looking at a screen. The tool for them must have big buttons and work with just one click so it does not interrupt their work.
+
+**3. Occasional Visitors**
+
+* Profile: People from outside the university.
+* Tech Experience: Unknown / Variable.
+* Characteristics: They do not know the layout of the campus (names of buildings or zones), so they depend completely on the visual map to guide them.
+
+
 ### 1.4. Limitations
+
+**a) Regulatory Policies:**
+The system must strictly follow the "Habeas Data" law and EAFIT's privacy rules because it handles institutional emails.
+
+**b) Hardware Limitations:**
+Connectivity: The system depends on the user's internet connection (4G/5G or EAFIT Wi-Fi). In difficult areas like underground parking (basements), the signal might fail, preventing real-time updates.
+* No Sensors: Since we do not use automatic sensors in every spot, the system's accuracy initially depends on humans (manual updates by the staff).
+* Battery: The devices used by the guards run on batteries. If they run out of power, the process stops.
+* Screen: The app must look good on small screens (mobile phones). It cannot be designed only for computers or tablets.
+
+**c) Interfaces to other applications**:
+The login depends on EAFIT's authentication services. If the university system is down, users cannot log in to the app.
+
+**d) Parallel Operation:**
+The system works at the same time as the physical manual operation. Even if the app says "Full," the physical guard has the final authority at the gate. The software does not replace the physical barrier or the guard; it only gives information.
+
+**e) Audit functions:**
+In the future, the system must record who changed the status of a parking spot. If a guard marks a spot as "Full" by mistake, we need a record (log) of which administrative user did it and at what time.
+
+**f) Control functions:**
+Strict separation of roles: A student can never change a parking spot status to "Free." The system must block these functions for non-administrative users.
+
+* g) Signal handshake protocols:
+The app uses standard network protocols (HTTP/HTTPS). It depends on the stability of the campus Wi-Fi or 4G. If the network connection fails, real-time updates stop.
+
+* h) Quality requirements (Reliability):
+There is a small time delay (latency) between the moment a car parks and the moment the guard updates the status in the app.
+
+**i) Criticality of the application:**
+Medium/Low Criticality: If the app fails, nobody dies and no massive amount of money is lost, but it causes traffic and annoyance at the university. It is a support tool, not a mission-critical system.
+
+**j) Safety considerations:**
+The app is designed not to distract the driver. It uses big buttons and clear colors (Green/Red) so it can be understood with a quick glance and does not cause accidents.
+
+**k) Physical/mental consideration:**
+Cognitive Load: The average driver arrives at the university with high levels of stress and anxiety about time (classes/meetings). The application must not require complex thinking.
 
 ## 📌 REFERENCES
 
