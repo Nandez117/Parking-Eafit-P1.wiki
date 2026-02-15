@@ -49,7 +49,7 @@ Since the application handles light data (status and coordinates) and does not d
 **h) Site adaptation requirements:**
 The software must be configured specifically for EAFIT University. The ParkingLot and Zone entities from the domain model must be filled with real information about the parking lots (e.g., Engineering Parking, Language Center Parking) and their specific capacities.
 
-**Block diagram**
+### Block diagram
 
 <img width="826" height="441" alt="BlockDiagram" src="https://github.com/user-attachments/assets/f82e148e-924d-4529-906b-67db425542fc" />
 
