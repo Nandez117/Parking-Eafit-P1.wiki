@@ -111,10 +111,10 @@ In the future, the system must record who changed the status of a parking spot. 
 **f) Control functions:**
 Strict separation of roles: A student can never change a parking spot status to "Free." The system must block these functions for non-administrative users.
 
-* g) Signal handshake protocols:
+**g) Signal handshake protocols:**
 The app uses standard network protocols (HTTP/HTTPS). It depends on the stability of the campus Wi-Fi or 4G. If the network connection fails, real-time updates stop.
 
-* h) Quality requirements (Reliability):
+**h) Quality requirements (Reliability):**
 There is a small time delay (latency) between the moment a car parks and the moment the guard updates the status in the app.
 
 **i) Criticality of the application:**
