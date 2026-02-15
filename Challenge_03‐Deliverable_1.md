@@ -12,6 +12,15 @@
 ## 📌 REFERENCES
 
 ## 📌 SPECIFIC REQUIREMENTS
+### Functions
+* When the parking occupancy counter equals the total capacity, the system shall switch the entrance traffic light status from green to red.
+* When the user accesses the "Live Map" view, the system shall display the number of available spots per zone in real-time.
+* 
+### Usability Requirements
+
+### Logical Database Requirements
+
+### Constraints
 
 ## 📌 VIDEO
 
