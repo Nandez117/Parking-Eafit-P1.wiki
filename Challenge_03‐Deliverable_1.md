@@ -85,6 +85,10 @@ The Parking EAFIT P1 system is a web-based solution designed to streamline the p
 13.	If the parking occupancy counter reaches the total capacity, the system shall switch the status indicator light from green to red.
 14.	When the user selects a fully occupied parking lot, the system shall display an approximate waiting time calculated based on the exit rate.
 15.	After the administrator modifies a spot status, the system shall update the map view globally for all active users in real-time.
+16.	If the occupancy counter of a parking zone reaches its maximum capacity, the system shall switch the zone status indicator to “Unavailable” mode.
+17.	While the user is logged into the system, the system shall allow navigation between the available main functions through the primary menu interface within 2 clicks.
+18. 	When the user selects an option from the main menu, the system shall display the corresponding function screen within 2 seconds.
+19.	When the Student requests parking zones ordered by availability, the system shall sort the list of zones in ascending order based on occupancy percentage and display the zone with the lowest occupancy first.
 
 ### 3.2 Usability Requirements
 
