@@ -53,8 +53,14 @@ The software must be configured specifically for EAFIT University. The ParkingLo
 
 <img width="826" height="441" alt="BlockDiagram" src="https://github.com/user-attachments/assets/f82e148e-924d-4529-906b-67db425542fc" />
 
-
 ### 1.2 Product functions
+The Parking EAFIT P1 system is a web-based solution designed to streamline the parking search process within the university campus. The product provides the following core functions to enhance user decision-making and administrative control:
+* Differentiated Authentication System: The system manages secure access through institutional credentials, providing two distinct entry paths for Students and Administrative staff. It integrates with the university's authentication logic to ensure that user sessions are handled securely and permissions are assigned based on the user's specific role.
+* Interactive Real-Time Availability Mapping: The application renders dynamic 2D maps for the three main campus parking lots (Engineering, Central, and Language). These maps visualize real-time occupancy by color-coding individual spots (Green for available, Red for occupied), allowing users to identify free spaces before physical arrival.
+* Intelligent Demand Forecasting: To optimize user time, the system calculates and displays an approximate waiting time for each parking lot based on current vehicle exit rates. Additionally, a centralized dashboard highlights the parking zone with the highest immediate availability via a smart notification banner.
+* Administrative Spot Management: The system provides administrative users with specialized tools to manually override spot statuses. This allows staff to block spaces for maintenance or specific events, with the changes propagating instantly as read-only data to all student interfaces to maintain information integrity.
+* Cross-Platform Responsive Experience: Built with a mobile-first approach using Bootstrap, the system ensures full functionality across smartphones, tablets, and desktops. The interface incorporates EAFIT's official visual identity and provides constant access to institutional contact information and campus location details through a persistent footer.
+
 
 ### 1.3 User Characteristics
 
