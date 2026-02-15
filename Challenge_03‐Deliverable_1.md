@@ -2,6 +2,57 @@
 
 ### 1.1 Product perspective
 
+**a) System interfaces:**
+
+The system will initially work as an independent entity, but it is designed to work within the EAFIT digital ecosystem. We plan a future connection with the official EAFIT website. Additionally, the system will need an interface with the institutional authentication system (EAFIT SSO) to validate users. This allows us to separate access permissions and ensures that only the active community (students, employees, professors) can access the platform, following the "Target Group" defined in the Product Vision.
+
+**b) User interfaces:**
+
+1. Authentication Module (Login):
+This is the first screen. Its main function is to identify the user role (Student/Professor or Administrative). This determines the permissions and actions allowed in the app (viewing vs. updating status).
+
+2. Main Interface (Dashboard):
+
+* Designed for quick navigation, composed of:
+* Navbar: Contains direct links to the subpages of each parking zone.
+* Real-Time Alert System: A banner that informs the user which parking lot has the most availability at that moment.
+* Navigation Cards: Visual elements with buttons that redirect to specific zones, making it easy to use on mobile devices.
+* Footer: Contains legal information (copyright) and a support channel (help number) to report issues.
+
+3. Parking Detail Interface:
+This is the operational view of the system. Its behavior adapts to the user role:
+For Students/Professors: Allows them to view the map of the selected parking lot, check the estimated wait time, and see the total available spaces.
+For Administrative: Enables controls to change the status of parking spots in the system, showing changes in real-time.
+
+4. Help and Support Interface:
+A module designed to help the user. It includes a quick guide on how the app and its symbols work. It also provides a direct communication channel (phone numbers) with security staff to report incidents or ask for help.
+
+**c) Hardware interfaces:**
+* The product follows the rule of "no complex hardware."
+* Client Devices: Smartphones (Android/iOS) for drivers to check availability in real-time.
+* Administrative Devices: Mobile phones or tablets used by administrative or security staff to register changes in the parking status (State and ParkingSpace in the diagram). Also, computers or laptops for system updates and improvements.
+
+**d) Software interfaces:**
+
+Database Management System: The system will interact with a relational database (as seen in the ER diagram with entities like ParkingLot, Zone, ParkingSpace) to save capacity and availability information.
+
+**e) Communications interfaces:**
+The system requires an active internet connection to guarantee "real-time visibility" as stated in the business needs. The communication protocol will be standard (HTTP/HTTPS) to exchange data between the client app and the server.
+
+**f) Memory:**
+Since the application handles light data (status and coordinates) and does not do heavy processing, the memory consumption on user devices will be low.
+
+**g) Operations:**
+* The system operation depends on a semi-manual strategy. The "Administrative" user plays a key role in keeping the information true. This reduces decision pressure but keeps human control. In the future, we want the change of status to be handled by digital sensors.
+* The system must support high traffic (concurrency) during the day.
+
+**h) Site adaptation requirements:**
+The software must be configured specifically for EAFIT University. The ParkingLot and Zone entities from the domain model must be filled with real information about the parking lots (e.g., Engineering Parking, Language Center Parking) and their specific capacities.
+
+**Block diagram**
+
+<img width="826" height="441" alt="BlockDiagram" src="https://github.com/user-attachments/assets/f82e148e-924d-4529-906b-67db425542fc" />
+
 
 ### 1.2 Product functions
 
