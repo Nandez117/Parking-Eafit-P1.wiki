@@ -1,10 +1,18 @@
-## 📌INTRODUCTION
+## 📌 INTRODUCTION
+
+### 1.1 Product perspective
 
 
-## 📌REFERENCES
+### 1.2 Product functions
 
-## 📌SPECIFIC REQUIREMENTS
+### 1.3 User Characteristics
 
-## 📌VIDEO
+### 1.4. Limitations
 
-## 📌MANAGEMENT
+## 📌 REFERENCES
+
+## 📌 SPECIFIC REQUIREMENTS
+
+## 📌 VIDEO
+
+## 📌 MANAGEMENT
