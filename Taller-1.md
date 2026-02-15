@@ -103,3 +103,37 @@ The free space's with help users to know lots on the parkings of the university
 **Screenshot / Example View** 
 
 <img width="950" height="442" alt="Captura de pantalla 2026-02-07 132944" src="https://github.com/user-attachments/assets/7df69427-4aed-4103-b2e7-2534dfca2556" />
+
+## 📌US 03 – Parking Lot Status Monitoring
+
+**As a security guard at EAFIT University**
+I want to view the current status of the parking lots (occupied and available spaces)
+So that I can better guide people entering the university.
+
+---
+
+**Description**
+
+This feature is part of the EAFIT Parking project and allows security staff to see the current status of the university parking lots.
+The system shows how many parking spaces are available and occupied in each parking area, helping guards make quick decisions and guide drivers correctly at the campus entrances.
+
+---
+**How It Works** 
+
+- Each parking lot (Engineering, Central, and Languages) is displayed on the dashboard.
+
+- For every parking lot, the system shows: Number of available spaces - Number of occupied spaces - Current status (Available / Full)
+
+- Colors help to quickly understand availability:
+
+*Green: many spaces available
+*Yellow: limited availability
+*Red: parking lot full or almost full
+
+- Information can be updated in real time or at a defined refresh rate.
+
+---
+
+**Screenshot / Example View** 
+
+<img width="1366" height="603" alt="captura" src="https://github.com/user-attachments/assets/9f620a57-b46e-48bc-b977-d724b8bde58c" />
