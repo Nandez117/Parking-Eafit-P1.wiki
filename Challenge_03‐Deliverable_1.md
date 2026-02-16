@@ -172,8 +172,23 @@ Cognitive Load: The average driver arrives at the university with high levels of
 * LDR9. The system shall ensure that each parking space references exactly one vehicle type record.
 * LDR10. The system shall associate each UpdateParkingSpace record with exactly one Administrative user.
 
-
 ### 3.4 Constraints
+The development and operation of the Parking EAFIT P1 system are limited by the following technical and institutional boundaries:
+
+Identity and Branding Standards:
+The system's user interface must strictly adhere to the official EAFIT Visual Identity Manual, specifically using the institutional color palette (Primary Blue and Yellow) and authorized typography for all web elements.
+
+Technological Stack (Frontend):
+The application's responsive design must be implemented exclusively using the Bootstrap v5.3 framework to ensure compatibility across different screen resolutions and browser engines.
+
+Authentication Protocol:
+The software must rely on the university's existing Single Sign-On (SSO) infrastructure for user validation. The system is prohibited from creating independent student or employee accounts outside of the institutional directory.
+
+Data Scope Limitation:
+The system is restricted to managing information for only three specific parking lots: Engineering, Central, and Language. Any expansion to other campus zones is considered out of scope for this deliverable.
+
+Language Constraint:
+As part of the academic requirements for Project Integrador 1, the Software Requirements Specification (SRS) should be provided in English and the final system interface must be provided in Spanish.
 
 ## 📌 VIDEO
 
