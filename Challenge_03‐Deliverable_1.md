@@ -127,6 +127,30 @@ The app is designed not to distract the driver. It uses big buttons and clear co
 Cognitive Load: The average driver arrives at the university with high levels of stress and anxiety about time (classes/meetings). The application must not require complex thinking.
 
 ## 📌 REFERENCES
+This section explains why we are making this system and the information we used to plan it.
+
+a) User Survey Results
+We did a survey with people at the university to see if they need this software. These are the most important results:
+
+User Profile: Most people who answered have their own car or motorcycle and use the university parking lots.
+
+Main Problems: 85% of users say that finding a free parking spot is "difficult" or "very difficult" during busy hours.
+
+Most Crowded Areas: The "Ingenierías" and "Central" parking lots are almost always full.
+
+App Usage: 92% of the people said they would use a mobile app or a website to check for free spots before they arrive at the campus.
+
+b) Background Information
+This project is part of EAFIT’s "Smart Campus" plan. We are using a tool called Django to build the system because it is very strong, safe, and it can handle many users at the same time.
+
+c) Problems to Solve
+The system wants to fix these specific problems:
+
+Wasted Time: Students and workers spend a lot of time waiting in lines and about 10 to 15 minutes looking for a place to park.
+
+Traffic Jams: There are too many cars waiting inside the university, and this blocks the roads.
+
+No Information: Right now, the university does not have exact numbers or data to help improve how cars move inside the campus.
 
 ## 📌 SPECIFIC REQUIREMENTS
 ### 3.1 Functions
