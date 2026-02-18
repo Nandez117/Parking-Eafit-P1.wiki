@@ -216,4 +216,6 @@ As part of the academic requirements for Project Integrador 1, the Software Requ
 
 ## 📌 VIDEO
 
+[VIDEO](https://youtu.be/6ehyZ6RXGIA)
+
 ## 📌 MANAGEMENT
