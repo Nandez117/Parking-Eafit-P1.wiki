@@ -155,7 +155,6 @@ The systems will show it on top of the most available parking lot, refreshing ev
 **How It Works** 
 
 -On top of each image a Tag will display saying "Más Disponible"
-
 -This tag will be "refreshed" every 5 minutes checking availability of each parking lot, and updating on which parking lot will displau
 
 ---
