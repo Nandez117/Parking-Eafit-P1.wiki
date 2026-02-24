@@ -121,15 +121,11 @@ The system shows how many parking spaces are available and occupied in each park
 **How It Works** 
 
 - Each parking lot (Engineering, Central, and Languages) is displayed on the dashboard.
-
 - For every parking lot, the system shows: Number of available spaces - Number of occupied spaces - Current status (Available / Full)
-
 - Colors help to quickly understand availability:
-
 *Green: many spaces available
 *Yellow: limited availability
 *Red: parking lot full or almost full
-
 - Information can be updated in real time or at a defined refresh rate.
 
 ---
@@ -137,3 +133,34 @@ The system shows how many parking spaces are available and occupied in each park
 **Screenshot / Example View** 
 
 <img width="1366" height="603" alt="captura" src="https://github.com/user-attachments/assets/9f620a57-b46e-48bc-b977-d724b8bde58c" />
+
+
+## 📌US 04 – Comparison of parking lots by available spaces 
+
+---
+
+**As an employee, external visitor, or graduate student**  
+I want to know in advance which parking lot has the most available spaces
+So that I can decide whether to drive, which parking lot to choose, or use another means of transport
+
+---
+
+**Description** 
+
+This feature is part of the Parking EAFIT project and allows users to **view the most available parking slots as a Tag** at campus parking lots.  
+The systems will show it on top of the most available parking lot, refreshing every 5 minutes letting the users know visually which its more free to use.
+
+--- 
+
+**How It Works** 
+
+-On top of each image a Tag will display saying "Más Disponible".
+-This tag will be "refreshed" every 5 minutes checking availability of each parking lot, and updating on which parking lot will displau
+
+---
+
+**Screenshot / Example View** 
+
+![US-04](https://github.com/user-attachments/assets/2d926a20-f8bb-4e26-b8b7-a9024a62932e)
+
+---
