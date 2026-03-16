@@ -37,6 +37,74 @@ Each of the mentioned components is a key and modular piece in the development. 
 
 ## 📌 MOCK-UPS
 
+<img width="472" height="299" alt="image" src="https://github.com/user-attachments/assets/56703183-71b9-46e4-be5c-d49c899a40c0" />
+
+
+### User Flow and Interface Description
+
+The interaction flow of the Parking EAFIT – Real-time Monitoring System begins on the main access screen. On this page, users are introduced to the platform through a brief overview explaining that the system provides intelligent monitoring of parking spaces across the university campus, allowing users to check parking availability, waiting times, and occupancy trends in real time.
+
+On the right side of the interface, users must select their role in the system, which determines their level of access and the functionalities they will have within the platform. The available roles are:
+
+---
+
+### Available Roles
+
+| Role | Access Type |
+|------|-------------|
+| 🎓 Student | Read-Only |
+| 👨‍🏫 Professor | Read-Only |
+| 👷 Employee | Read-Only |
+| 🛠️ Administrative | Edit Mode |
+
+Once the role is selected, the system redirects the user to the main parking monitoring dashboard.
+
+---
+
+### 👁️ Read-Only Access — Students, Professors & Employees
+
+Users with these roles can view real-time parking information but **cannot modify any data**. Within the main dashboard, users can observe:
+
+**🗺️ Visual Parking Map**
+- 🟢 **Green** — Available space
+- 🔴 **Red** — Occupied space
+
+**📊 Key System Indicators**
+- Number of available parking spaces
+- Occupancy percentage
+- Average vehicle dwell time
+- Estimated waiting time to find a parking spot
+
+**📈 Analytical Charts**
+- Hourly occupancy trend
+- Weekly occupancy trend
+- Annual occupancy trend
+
+---
+
+### 🔐 Administrative Access — Edit Mode
+
+If the user selects the **Administrative** role, the system requires authentication using an **institutional email and password**. After successful login, the administrator gains access to additional functionalities:
+
+- ✏️ Edit the status of parking spaces directly on the parking map
+- 🔄 Manually change a space from occupied to available (or vice versa)
+- 💾 Save changes to update the system data
+- 📡 Monitor parking metrics and traffic conditions across campus
+
+---
+
+### 📌 Footer — Institutional Information
+
+At the bottom of the interface, the platform displays a footer with important campus information:
+
+- 🚨 Emergency contact lines
+- 🔒 Campus security contact
+- 📍 Institutional location details
+- 🔗 Social or institutional links
+
+This ensures users always have quick access to important campus information while using the system.
+
+
 ## 📌 REQUIREMENTS
 
 ## 📌 VIDEO
