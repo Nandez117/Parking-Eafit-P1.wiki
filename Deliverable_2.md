@@ -15,7 +15,23 @@ All communications between the clients, the application server, and the external
 
 **Disclaimer:** Please note that this architecture represents an initial design proposal for our academic project. This is not a final product, and all components, technologies, and structural decisions outlined below are subject to change in every aspect as the development and testing phases evolve.
 
-### 1.2 
+### 1.2 COMPONENT DIAGRAM
+
+<img width="1218" height="485" alt="image" src="https://github.com/user-attachments/assets/950b2a34-d192-46ee-80d1-726be69a006d" />
+
+#### Component Diagram Description
+
+The architecture diagram is divided into four main nodes or environments, which group the system components:
+
+* **User Device:** It represents the user's environment (web browser or mobile app). Its goal is to show the direct interaction of the final user with the platform.
+
+* **Web Server:** This is the server where all the logic of the web application runs. Its mission is to make sure the system works correctly. This node hosts the main components: Web UI, Auth Manager, and Parking Engine.
+
+* **Database Server**: Here, all the system information is stored and managed. This information is necessary to show the user the real-time status of the parking lots.
+
+* **EAFIT Institutional Server**: It represents the university's external system that contains the records of the academic community. Its goal is to validate the user authentication when they try to log into the website.
+
+Each of the mentioned components is a key and modular piece in the development. This modularity makes them independent and makes maintenance easier in case of errors. Also, the components are related to each other through interfaces (visually represented as connectors and sockets). These interfaces clearly show what service one component offers and what the other needs to work. Every connection is vital for the correct operation of the application.
 
 ### 1.3 
 
@@ -26,4 +42,6 @@ All communications between the clients, the application server, and the external
 ## 📌 VIDEO
 
 ## 📌 MANAGEMENT
+[AGILE CEREMONIES](https://eafit-my.sharepoint.com/:x:/g/personal/iocampos1_eafit_edu_co/IQDOBbCrW3gCRoMfEtMsT5EYASkCPHYhfVlAYQKAIaajH-k?e=bzKLRK)
+
 
