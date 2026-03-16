@@ -38,6 +38,13 @@ Each of the mentioned components is a key and modular piece in the development. 
 ## 📌 MOCK-UPS
 
 <img width="472" height="299" alt="image" src="https://github.com/user-attachments/assets/56703183-71b9-46e4-be5c-d49c899a40c0" />
+<img width="200" height="319" alt="image" src="https://github.com/user-attachments/assets/25c00ada-4fd9-4ca3-851b-b6bc503e99b0" />
+<img width="214" height="238" alt="image" src="https://github.com/user-attachments/assets/c8379303-5bad-482d-89e1-8300c48663e1" />
+<img width="227" height="352" alt="image" src="https://github.com/user-attachments/assets/56e95ea9-34b8-49e2-8701-911e30fd8c01" />
+<img width="403" height="348" alt="image" src="https://github.com/user-attachments/assets/b5936e65-44f6-4112-bec8-f3adeebe9cc9" />
+<img width="241" height="366" alt="image" src="https://github.com/user-attachments/assets/24ec5926-de5a-466b-a484-77b82c2c0c22" />
+<img width="313" height="271" alt="image" src="https://github.com/user-attachments/assets/f1ec27b3-7bff-4984-afd7-86ad9730b8b1" />
+
 
 
 ### User Flow and Interface Description
@@ -61,46 +68,46 @@ Once the role is selected, the system redirects the user to the main parking mon
 
 ---
 
-### 👁️ Read-Only Access — Students, Professors & Employees
+###  Read-Only Access — Students, Professors & Employees
 
 Users with these roles can view real-time parking information but **cannot modify any data**. Within the main dashboard, users can observe:
 
-**🗺️ Visual Parking Map**
+** Visual Parking Map**
 - 🟢 **Green** — Available space
 - 🔴 **Red** — Occupied space
 
-**📊 Key System Indicators**
+** Key System Indicators**
 - Number of available parking spaces
 - Occupancy percentage
 - Average vehicle dwell time
 - Estimated waiting time to find a parking spot
 
-**📈 Analytical Charts**
+** Analytical Charts**
 - Hourly occupancy trend
 - Weekly occupancy trend
 - Annual occupancy trend
 
 ---
 
-### 🔐 Administrative Access — Edit Mode
+### Administrative Access — Edit Mode
 
 If the user selects the **Administrative** role, the system requires authentication using an **institutional email and password**. After successful login, the administrator gains access to additional functionalities:
 
-- ✏️ Edit the status of parking spaces directly on the parking map
-- 🔄 Manually change a space from occupied to available (or vice versa)
-- 💾 Save changes to update the system data
-- 📡 Monitor parking metrics and traffic conditions across campus
+-  Edit the status of parking spaces directly on the parking map
+-  Manually change a space from occupied to available (or vice versa)
+-  Save changes to update the system data
+-  Monitor parking metrics and traffic conditions across campus
 
 ---
 
-### 📌 Footer — Institutional Information
+###  Footer — Institutional Information
 
 At the bottom of the interface, the platform displays a footer with important campus information:
 
-- 🚨 Emergency contact lines
-- 🔒 Campus security contact
-- 📍 Institutional location details
-- 🔗 Social or institutional links
+- Emergency contact lines
+- Campus security contact
+- Institutional location details
+- Social or institutional links
 
 This ensures users always have quick access to important campus information while using the system.
 
