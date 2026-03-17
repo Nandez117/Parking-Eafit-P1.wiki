@@ -47,6 +47,9 @@ Each of the mentioned components is a key and modular piece in the development. 
       <img width="300" alt="Screen 1" src="https://github.com/user-attachments/assets/56703183-71b9-46e4-be5c-d49c899a40c0" />
     </td>
     <td align="center">
+      <img width="300" alt="Screen 1" src="https://github.com/user-attachments/assets/a8c5dfa0-234a-457c-bbd6-2ec47af5d4b6"/>
+    </td>
+    <td align="center">
       <img width="200" alt="Screen 2" src="https://github.com/user-attachments/assets/25c00ada-4fd9-4ca3-851b-b6bc503e99b0" />
     </td>
     <td align="center">
