@@ -104,7 +104,7 @@ Once the role is selected, the system redirects the user to the main parking mon
 
 Users with these roles can view real-time parking information but **cannot modify any data**. Within the main dashboard, users can observe:
 
-** Visual Parking Map**
+**Visual Parking Map**
 - 🟢 **Green** — Available space
 - 🔴 **Red** — Occupied space
 
