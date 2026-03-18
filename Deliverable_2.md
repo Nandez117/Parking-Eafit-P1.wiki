@@ -2,6 +2,8 @@
 
 ### 1.1 DEPLOYMENT DIAGRAM
 
+
+
 [DEPLOYMENT DIAGRAM](https://mermaid.ai/d/dd66bef4-bd65-456d-aa0a-9e64dfeaffe2)
 
 The deployment architecture for the **Parking EAFIT P1** system follows a client-server web model designed for simplicity, rapid development, and high accessibility. The diagram illustrates the following key nodes and technology choices:
