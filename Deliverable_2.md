@@ -170,4 +170,7 @@ This ensures users always have quick access to important campus information whil
 ## 📌 MANAGEMENT
 [AGILE CEREMONIES](https://eafit-my.sharepoint.com/:x:/g/personal/iocampos1_eafit_edu_co/IQDOBbCrW3gCRoMfEtMsT5EYASkCPHYhfVlAYQKAIaajH-k?e=bzKLRK)
 
+## 📌 REFERENCES
+
+
 
