@@ -95,7 +95,7 @@ The architecture diagram is divided into four main nodes or environments, which 
 </table>
 ---
 
-### 🎬 Vista Funcional del Mock-up
+### 🎬 Functional View of the Mock-up
 
 > 🔗 **Demo interactivo:** https://rp.mockplus.com/rps/q186dwyxUk/OiaN_ToSN1? Please view 《Parking EAFIT》
 
