@@ -19,6 +19,8 @@ All communications between the clients, the application server, and the external
 
 <img width="1218" height="485" alt="image" src="https://github.com/user-attachments/assets/950b2a34-d192-46ee-80d1-726be69a006d" />
 
+https://lucid.app/lucidchart/84f36525-f012-49ad-bc6f-b495726b45bc/edit?viewport_loc=-4768%2C-2604%2C4308%2C2044%2C0_0&invitationId=inv_7cc58445-e969-40cd-b7c3-1f6d34c4cc10
+
 #### Component Diagram Description
 
 The architecture diagram is divided into four main nodes or environments, which group the system components:
