@@ -72,24 +72,24 @@ The architecture diagram is divided into four main nodes or environments, which 
       <img width="250" alt="Screen 2" src="https://github.com/user-attachments/assets/a8c5dfa0-234a-457c-bbd6-2ec47af5d4b6" />
     </td>
     <td align="center">
-      <img width="250" alt="Screen 3" src="https://github.com/user-attachments/assets/25c00ada-4fd9-4ca3-851b-b6bc503e99b0" />
+      <img width="250" alt="Screen 3" src="https://github.com/user-attachments/assets/3c339920-2e49-4887-9168-a7e18d083926" />
     </td>
     <td align="center">
-      <img width="250" alt="Screen 4" src="https://github.com/user-attachments/assets/c8379303-5bad-482d-89e1-8300c48663e1" />
+      <img width="250" alt="Screen 4" src="https://github.com/user-attachments/assets/355e778d-4a27-44b2-a175-1b1e86ca2dce" />
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img width="250" alt="Screen 5" src="https://github.com/user-attachments/assets/56e95ea9-34b8-49e2-8701-911e30fd8c01" />
+      <img width="250" alt="Screen 5" src="https://github.com/user-attachments/assets/4afdbea3-6177-4f93-8430-807fdfcc2438" />
     </td>
     <td align="center">
-      <img width="250" alt="Screen 6" src="https://github.com/user-attachments/assets/b5936e65-44f6-4112-bec8-f3adeebe9cc9" />
+      <img width="250" alt="Screen 6" src="https://github.com/user-attachments/assets/fcfbde22-76e3-44c4-8c5e-401f7ad234fd" />
     </td>
     <td align="center">
-      <img width="250" alt="Screen 7" src="https://github.com/user-attachments/assets/24ec5926-de5a-466b-a484-77b82c2c0c22" />
+      <img width="250" alt="Screen 7" src="https://github.com/user-attachments/assets/c558edd5-0515-46fb-a260-e4a1bbae2a5d" />
     </td>
     <td align="center">
-      <img width="250" alt="Screen 8" src="https://github.com/user-attachments/assets/f1ec27b3-7bff-4984-afd7-86ad9730b8b1" />
+      <img width="250" alt="Screen 8" src="https://github.com/user-attachments/assets/892a8a1c-79f1-4e6c-8cae-1a68542c5c31" />
     </td>
   </tr>
 </table>
