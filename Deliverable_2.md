@@ -2,9 +2,9 @@
 
 ### 1.1 DEPLOYMENT DIAGRAM
 
+<img width="826" height="621" alt="image" src="https://github.com/user-attachments/assets/08b9402e-0853-4c3a-9028-8cbf1c4937cf" />
 
-
-[DEPLOYMENT DIAGRAM](https://mermaid.ai/d/dd66bef4-bd65-456d-aa0a-9e64dfeaffe2)
+https://mermaid.ai/d/dd66bef4-bd65-456d-aa0a-9e64dfeaffe2
 
 The deployment architecture for the **Parking EAFIT P1** system follows a client-server web model designed for simplicity, rapid development, and high accessibility. The diagram illustrates the following key nodes and technology choices:
 
@@ -22,21 +22,39 @@ All communications between the clients, the application server, and the external
 <img width="1218" height="485" alt="image" src="https://github.com/user-attachments/assets/950b2a34-d192-46ee-80d1-726be69a006d" />
 
 https://lucid.app/lucidchart/84f36525-f012-49ad-bc6f-b495726b45bc/edit?viewport_loc=-4768%2C-2604%2C4308%2C2044%2C0_0&invitationId=inv_7cc58445-e969-40cd-b7c3-1f6d34c4cc10
-
-#### Component Diagram Description
+### 1. Component Diagram Description
 
 The architecture diagram is divided into four main nodes or environments, which group the system components:
 
-* **User Device:** It represents the user's environment (web browser or mobile app). Its goal is to show the direct interaction of the final user with the platform.
+**User Device**
+> It represents the user's environment (web browser or mobile app). Its goal is to show the direct interaction of the final user with the platform.
+└── **Web Browser / Client App:** This is the starting point for the final user. It represents the browser or mobile app the person uses to interact with the parking system.
 
-* **Web Server:** This is the server where all the logic of the web application runs. Its mission is to make sure the system works correctly. This node hosts the main components: Web UI, Auth Manager, and Parking Engine.
+**Web Server**
+> This is the server where all the logic of the web application runs. Its mission is to make sure the system works correctly. This node hosts the main components: Web UI, Auth Manager, and Parking Engine.
+├── **Web UI** (`<<frontend>>`): This is the user interface. Its job is to show the information visually and receive the user's clicks and actions.
+├── **Auth Manager** (`<<controller>>`): This component handles the user login and system security.
+└── **Parking Engine** (`<<subsystem>>`): This is the main brain of the system. It handles all the rules and logic about parking availability and status.
 
-* **Database Server**: Here, all the system information is stored and managed. This information is necessary to show the user the real-time status of the parking lots.
+**Database Server**
+> Here, all the system information is stored and managed. This information is necessary to show the user the real-time status of the parking lots.
+└── **Data Persistence** (`<<database>>`): This component is responsible for saving and loading all the system information (like parking history and real-time status).
 
-* **EAFIT Institutional Server**: It represents the university's external system that contains the records of the academic community. Its goal is to validate the user authentication when they try to log into the website.
+**EAFIT Institutional Server**
+> It represents the university's external system that contains the records of the academic community. Its goal is to validate the user authentication when they try to log into the website.
+└── **EAFIT SSO** (`<<external system>>`): This is the university's Single Sign-On system. It is an external system that has the official records to check if a user belongs to the university community.
 
-Each of the mentioned components is a key and modular piece in the development. This modularity makes them independent and makes maintenance easier in case of errors. Also, the components are related to each other through interfaces (visually represented as connectors and sockets). These interfaces clearly show what service one component offers and what the other needs to work. Every connection is vital for the correct operation of the application.
+---
 
+*Each of the mentioned components is a key and modular piece in the development. This modularity makes them independent and makes maintenance easier in case of errors. Also, the components are related to each other through interfaces (visually represented as connectors and sockets). These interfaces clearly show what service one component offers and what the other needs to work. Every connection is vital for the correct operation of the application.*
+
+### 2. Relationships and Interfaces Description
+
+* **`IDashboard`**: This connects the Web Browser with the Web UI. It allows the user's device to see and use the visual dashboard of the system.
+* **`ILogin`**: This connects the Web UI with the Auth Manager. The user interface uses this connection to send login information and request user verification.
+* **`IOperations`**: This connects the Web UI with the Parking Engine. Through this interface, the frontend asks for real-time parking information to show to the user.
+* **`IData`**: This is a shared connection. Both the Auth Manager and the Parking Engine use it to connect with Data Persistence. It allows them to save or read information from the database.
+* **`IValidation`**: This connects the Auth Manager with the EAFIT SSO. Our system uses this interface to ask the university's server if the student's or employee's login details are correct.
 ### 1.3 
 
 ## 📌 MOCK-UPS
