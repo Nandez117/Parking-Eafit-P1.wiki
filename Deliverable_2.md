@@ -59,9 +59,7 @@ The architecture diagram is divided into four main nodes or environments, which 
 
 ## 📌 MOCK-UPS
 
-## 📌 MOCK-UPS
-
-### 🖼️ Static Mock-up Screens
+### Static Mock-up Screens
 
 <table>
   <tr>
@@ -95,7 +93,7 @@ The architecture diagram is divided into four main nodes or environments, which 
 </table>
 ---
 
-### 🎬 Functional View of the Mock-up
+### Functional View of the Mock-up
 
 > 🔗 **Demo interactivo:** https://rp.mockplus.com/rps/q186dwyxUk/OiaN_ToSN1? Please view 《Parking EAFIT》
 
