@@ -55,7 +55,50 @@ The architecture diagram is divided into four main nodes or environments, which 
 * **`IOperations`**: This connects the Web UI with the Parking Engine. Through this interface, the frontend asks for real-time parking information to show to the user.
 * **`IData`**: This is a shared connection. Both the Auth Manager and the Parking Engine use it to connect with Data Persistence. It allows them to save or read information from the database.
 * **`IValidation`**: This connects the Auth Manager with the EAFIT SSO. Our system uses this interface to ask the university's server if the student's or employee's login details are correct.
-### 1.3 
+### 1.3 DATA MODEL
+<img width="844" height="603" alt="Modelorelacional_parkinEafit" src="https://github.com/user-attachments/assets/d82ce919-9534-49c9-b0b5-b4dae85ae194" />
+
+# Technical Specification: Parking Monitoring System
+
+## 1. Problem Description
+Currently, the management and monitoring of space availability across various parking zones requires centralized control. A technological solution is needed to record the physical structure of campus parking lots, categorized by zones or blocks. 
+
+The system must store:
+* **Parking Lot Identity:** Name, location, and total capacity.
+* **Real-time Monitoring:** The status of each individual space (**Occupied**, **Available**, or **Under Maintenance**).
+* **Tracking:** Space number, current status, and the timestamp of the last update.
+
+### Core Logic
+- A **Parking Lot** contains many spaces.
+- A specific **Parking Space** belongs to exactly one parking lot.
+- A space receives multiple status updates over time.
+- An **Administrator** can perform multiple updates.
+---
+
+## 2. Security & Auditing
+For security and internal control, the system is restricted to **authorized administrative users** via credentials. 
+
+**Business Critical Requirement:** The system must maintain an immutable **historical audit log** for every status change, documenting:
+1. The administrator responsible for the change.
+2. The exact timestamp.
+3. The state transition (from state A to state B).
+4. The specific space affected.
+
+---
+
+## 3. Data Model & Entities
+
+| Entity | Description | Key Role |
+| :--- | :--- | :--- |
+| **ParkingLot** | Main entity grouping the cells. | Primary entry point for occupancy queries via `idParkingLot`. |
+| **ParkingSpace** | Weak entity dependent on a `ParkingLot`. | Stores real-time status for high-speed availability lookups. |
+| **AdminUser** | Independent entity for logistics/security staff. | Manages sessions; uses `password` for security. |
+| **StatusUpdate** | Transactional/Bridge entity for auditing. | Connects `ParkingSpace` and `AdminUser` to create an immutable operational log. |
+
+
+---
+
+
 
 ## 📌 MOCK-UPS
 
