@@ -1,4 +1,4 @@
-# 📌 Manual de Identidad Corporativa - Parking EAFIT
+# Manual de Identidad Corporativa - Parking EAFIT
 
 [cite_start]Este documento resume de manera práctica las características fundamentales de la marca **PARKING EAFIT**[cite: 5]. [cite_start]Sirve como guía para la creación de todos los elementos gráficos y la aplicación adecuada de la identidad corporativa[cite: 6, 7].
 
