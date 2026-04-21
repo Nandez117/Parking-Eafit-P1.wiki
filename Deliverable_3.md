@@ -7,7 +7,7 @@ This document summarizes in a practical way the main characteristics of the **PA
 
 ---
 
-## 📌 Strategic Identity
+## Strategic Identity
 
 | Element | Description |
 | :--- | :--- |
@@ -19,7 +19,7 @@ This document summarizes in a practical way the main characteristics of the **PA
 
 ---
 
-## 📌 Logo and Visual Guidelines
+## Logo and Visual Guidelines
 
 | Specification | Detail |
 | :--- | :--- |
@@ -30,7 +30,7 @@ This document summarizes in a practical way the main characteristics of the **PA
 
 ---
 
-## 📌 Color System and Typography
+## Color System and Typography
 
 | Category | Colors (Hex Code) |
 | :--- | :--- |
