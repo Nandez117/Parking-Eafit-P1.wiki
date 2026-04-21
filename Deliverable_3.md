@@ -1,39 +1,40 @@
-# 📌 Manual de Identidad Corporativa - Parking EAFIT
+# 📌 Corporate Identity Manual - Parking EAFIT
+[In the following link, you will find the complete manual](https://canva.link/5k45l9ulseeaye8)
 
-Este documento resume de manera práctica las características fundamentales de la marca **PARKING EAFIT**. Sirve como guía para la creación de todos los elementos gráficos y la aplicación adecuada de la identidad corporativa.
+This document summarizes in a practical way the main characteristics of the **PARKING EAFIT** brand. It serves as a guide for creating all graphic elements and applying the corporate identity correctly.
 
-> **"Para la comunidad EAFIT, un parqueo a tu medida: eficiente, seguro y sin dar vueltas perdidas."**
-
----
-
-## 📌 Identidad Estratégica
-
-| Elemento | Descripción |
-| :--- | :--- |
-| **Propósito** | Más allá de contar carros, el sistema existe para eliminar la frustración y el estrés de dar vueltas buscando un espacio, permitiendo que estudiantes y staff dediquen su tiempo a lo que realmente importa: la academia y su bienestar. |
-| **Misión** | Brindar a los estudiantes, empleados y personal de seguridad de EAFIT una plataforma web ágil y en tiempo real que facilite la búsqueda, gestión y control de los espacios de parqueo, optimizando la movilidad interna y reduciendo la congestión vehicular en el campus. |
-| **Visión** | Convertirnos en el sistema referente de movilidad inteligente y sostenible dentro de la institución educativa, evolucionando hacia un ecosistema que integre predicción de ocupación y gestión eficiente de los recursos físicos de la universidad. |
-| **Valores** | **Eficiencia:** La información debe ser precisa y en tiempo real.<br>**Accesibilidad:** Diseñamos para todos, el sistema debe ser intuitivo y fácil de usar sin instalar nada.<br>**Seguridad:** Protegemos la información apoyándonos en la infraestructura institucional. |
-| **Tono de Voz** | Directo, conversacional y humano. Comunicación sin tecnicismos, pensada tanto para un estudiante afanado como para un guarda bajo el sol. |
+> **"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."**
 
 ---
 
-## 📌 Logotipo y Normativa Visual
+## 📌 Strategic Identity
 
-| Especificación | Detalle |
+| Element | Description |
 | :--- | :--- |
-| **Composición** | El logotipo está compuesto por un bloque tipográfico jerarquizado y un elemento icónico que representa el vehículo, reforzando visualmente el concepto de parqueadero inteligente. |
-| **Planimetría** | Cuenta con un ángulo de inclinación de 15°. El ancho total del conjunto principal abarca una proporción de 8.45X. |
-| **Zona de Protección** | Definida por la variable "X" (que equivale a la altura total de la letra P). Esto asegura el espacio de respiración alrededor del logo. |
-| **Reglas de Uso** | **Permitidos:** Uso del logo original, versiones en positivo y en negativo.<br>**No Permitidos:** No alterar el color, no cambiar el orden de las palabras, ni alterar la dirección del logo. |
+| **Purpose** | More than just counting cars, the system exists to eliminate the frustration and stress of driving around looking for a space. It allows students and staff to spend their time on what really matters: their studies and their well-being. |
+| **Mission** | To provide students, employees, and security staff at EAFIT with a fast, real-time web platform. This platform makes it easy to find, manage, and control parking spaces, improving internal mobility and reducing traffic on campus. |
+| **Vision** | To become the leading system for smart and sustainable mobility inside the educational institution. We want to evolve into an ecosystem that predicts occupancy and manages the university's physical resources efficiently. |
+| **Values** | **Efficiency:** Information must be accurate and in real-time.<br>**Accessibility:** We design for everyone. The system must be intuitive and easy to use without installing anything.<br>**Security:** We protect information using the institution's infrastructure. |
+| **Tone of Voice** | Direct, conversational, and human. Communication without complex technical words, designed for both a student in a hurry and a security guard working under the sun. |
 
 ---
 
-## 📌 Sistema de Color y Tipografía
+## 📌 Logo and Visual Guidelines
 
-| Categoría | Colores (Código Hexadecimal) |
+| Specification | Detail |
 | :--- | :--- |
-| **Colores Principales** | Azul Corporativo (`#0c1d49`)<br>Negro (`#000000`)<br>Blanco (`#FFFFFF`) |
-| **Colores de Interfaz (UI)** | Azul Oscuro (`#0d1b3e`)<br>Gris Texto (`#374151`)<br>Gris Claro (`#f3f4f6`)<br>Gris Medio (`#64748b`, `#767676`) |
-| **Colores de Estado** | Ocupado/Peligro (`#ef4444`, `#dc3545`)<br>Disponible/Éxito (`#22c55e`, `#198754`)<br>Alerta/Mantenimiento (`#f59e0b`)<br>Información/Primario (`#4b82dc`, `#6d63f2`) |
-| **Tipografía** | Uso de familias sans-serif para garantizar legibilidad en pantallas. Se aplicarán distintos pesos (bold, regular) para la jerarquización de datos. |
+| **Composition** | The logo is composed of a hierarchical text block and an iconic element that represents a vehicle. This visually reinforces the concept of smart parking. |
+| **Planimetry** | It has a 15° inclination angle. The total width of the main set is 8.45X. |
+| **Clear Space** | Defined by the variable "X" (which is equal to the total height of the letter P). This ensures breathing space around the logo. |
+| **Rules of Use** | **Allowed:** Use of the original logo, positive and negative versions.<br>**Not Allowed:** Do not change the color, do not change the order of the words, and do not change the direction of the logo. |
+
+---
+
+## 📌 Color System and Typography
+
+| Category | Colors (Hex Code) |
+| :--- | :--- |
+| **Main Colors** | Corporate Blue (`#0c1d49`)<br>Black (`#000000`)<br>White (`#FFFFFF`) |
+| **Interface Colors (UI)** | Dark Blue (`#0d1b3e`)<br>Text Gray (`#374151`)<br>Light Gray (`#f3f4f6`)<br>Medium Gray (`#64748b`, `#767676`) |
+| **State Colors** | Occupied/Danger (`#ef4444`, `#dc3545`)<br>Available/Success (`#22c55e`, `#198754`)<br>Warning/Maintenance (`#f59e0b`)<br>Information/Primary (`#4b82dc`, `#6d63f2`) |
+| **Typography** | Use of sans-serif font families to ensure readability on screens. Different weights (bold, regular) will be used to organize data and information. |
