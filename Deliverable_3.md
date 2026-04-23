@@ -1,4 +1,9 @@
-# 📌 Corporate Identity Manual - Parking EAFIT
+# 📌 1. Diagrams
+1.1
+1.2
+1.3
+
+# 📌 2. Corporate Identity Manual - Parking EAFIT
 [In the following link, you will find the complete manual](https://canva.link/5k45l9ulseeaye8)
 
 This document summarizes in a practical way the main characteristics of the **PARKING EAFIT** brand. It serves as a guide for creating all graphic elements and applying the corporate identity correctly.
