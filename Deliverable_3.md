@@ -111,3 +111,50 @@ Students, professors, or administrative staff from EAFIT University who use a pr
 > I want to clarify something very important: **We are evaluating the system, not you.** Don't worry about making mistakes because there are no wrong answers. If you feel lost, the problem is with the design, not you. 
 >
 > I ask you to please think out loud, tell me everything you are reading, thinking, or if something seems confusing. Do you have any questions before we begin?"
+
+---
+# 📌 Feedbacks
+## 1: Initial Observations and UI Notes by user 1
+
+* License Plate Validation
+* Accepts only letters.
+* Accepts only numbers.
+* The tokens ran out.
+* The navbar always remains visible so that the user doesn't get lost.
+* The Occupation analysis is very cool.
+* Add Motor/Engine, Add zone.
+* The "Contact support" button doesn't work.
+* Colors
+* Validation.
+* Insert license plates.
+* It took a little while, the home screen is easy to discover.
+* Maybe add colors to the home
+* The report worked.
+* Clicked on contact, it didn't work.
+* If everything is full, is there an estimated wait time for the Line? REVIEW THE LINE THING.
+* What did they want to see? Wait time in the Centered Line.
+* License Plate Validation.
+* Registered license plate with "pico y placa" restriction, issue an alert to the guard.
+* Warn that it is Blocked.
+
+---
+
+## 2: Feedback and Features by user 2
+
+* Questions the change per zone graph.
+* There is no update button.
+* Update previously.
+* Change shades of red, not green-yellow - orange.
+* They got confused between Occupation and the total amount of spaces per parking lot.
+* Login types: (Enter license plate) (Do not enter license plate).
+* The amount of cars that enter and cars that leave matters.
+* They really liked the graphs.
+* Add another graph, Depends on the time of day.
+* Support button missing, What does it do?
+* Does it solve the real problem?
+* How does the application...
+* There will absolutely be full parking lots.
+* Inform status.
+* Sensor that updates directly.
+* License plates in each space.
+* A student doesn't care if they lose the "how".
