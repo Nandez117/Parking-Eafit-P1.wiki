@@ -1,7 +1,79 @@
 # 📌 1. Diagrams
-1.1
-1.2
-1.3
+1.1 DEPLOYMENT DIAGRAM
+<img width="3025" height="1130" alt="image" src="https://github.com/user-attachments/assets/3a444ede-112a-4818-a811-ba4092c0cfbb" />
+https://mermaid.ai/d/e7ff0f44-c2a3-4bca-a602-50d479cd38ea
+
+### Technical Specification
+
+**Disclaimer:** *This architecture represents a rigorous technical baseline for the production environment. This is not a final product, and all components, technologies, and structural decisions outlined below are subject to change as the development and testing phases evolve.*
+
+#### 1. Infrastructure and Deployment (AWS)
+
+The system is architected to run on a professional cloud environment to ensure reliability:
+
+* **Compute (EC2):** The core application resides in an **AWS EC2 t3.micro instance**. This virtual server runs **Ubuntu 22.04 LTS**, providing a stable and secure environment for the Django backend.
+* **Web Server Layer:** We utilize **Gunicorn** as a high-performance WSGI server to interface between the web requests and the **Django 5.x** logic, ensuring efficient handling of concurrent sessions.
+* **Storage (EBS):** The database and static files are stored on **Amazon EBS (Elastic Block Store)**. This provides persistent block-level storage, ensuring that data is not lost even if the EC2 instance is stopped or rebooted.
+* **Security:** Communication is secured via **HTTPS (TCP port 443)** using **TLS 1.3** encryption. Authentication is delegated to the **EAFIT SSO API** via REST, ensuring that sensitive user credentials never touch our local storage.
+
+#### 2. Relational Database Specification (Data Rigor)
+
+To address the requirement for technical rigor, the database schema follows the **Third Normal Form (3NF)**, eliminating data redundancy and ensuring referential integrity.
+
+**Entity-Relationship Logic:**
+
+* **ParkingLot (1:N) Zone:** A parking lot is divided into multiple specific zones.
+* **Zone (1:N) ParkingSpace:** Each zone manages multiple individual parking spaces.
+
+**Technical Constraints:**
+
+* **Primary Keys (PK):** All tables implement an `Auto-Incrementing Integer PK` for optimized indexing and row identification.
+* **Foreign Keys (FK):** Strict referential integrity is enforced. For example, `ParkingSpace.zone_id` is a FK pointing to `Zone.id`. We implement `ON DELETE CASCADE` constraints to ensure that if a zone is removed, its associated spaces are correctly cleaned up.
+* **Domain Integrity:** The `status` field in the `ParkingSpace` table is constrained to specific values (`Available`, `Occupied`, `Maintenance`), preventing invalid data states.
+* **ACID Compliance:** By using **SQLite 3**, we ensure that all transactions (like marking a spot as occupied) are Atomic, Consistent, Isolated, and Durable, preventing data corruption during simultaneous updates.
+---
+
+### 1.2 COMPONENT DIAGRAM
+
+<img width="1218" height="485" alt="image" src="https://github.com/user-attachments/assets/950b2a34-d192-46ee-80d1-726be69a006d" />
+
+https://lucid.app/lucidchart/84f36525-f012-49ad-bc6f-b495726b45bc/edit?viewport_loc=-4768%2C-2604%2C4308%2C2044%2C0_0&invitationId=inv_7cc58445-e969-40cd-b7c3-1f6d34c4cc10
+### 1. Component Diagram Description
+
+The architecture diagram is divided into four main nodes or environments, which group the system components:
+
+**User Device**
+> It represents the user's environment (web browser or mobile app). Its goal is to show the direct interaction of the final user with the platform.
+└── **Web Browser / Client App:** This is the starting point for the final user. It represents the browser or mobile app the person uses to interact with the parking system.
+
+**Web Server**
+> This is the server where all the logic of the web application runs. Its mission is to make sure the system works correctly. This node hosts the main components: Web UI, Auth Manager, and Parking Engine.
+├── **Web UI** (`<<frontend>>`): This is the user interface. Its job is to show the information visually and receive the user's clicks and actions.
+├── **Auth Manager** (`<<controller>>`): This component handles the user login and system security.
+└── **Parking Engine** (`<<subsystem>>`): This is the main brain of the system. It handles all the rules and logic about parking availability and status.
+
+**Database Server**
+> Here, all the system information is stored and managed. This information is necessary to show the user the real-time status of the parking lots.
+└── **Data Persistence** (`<<database>>`): This component is responsible for saving and loading all the system information (like parking history and real-time status).
+
+**EAFIT Institutional Server**
+> It represents the university's external system that contains the records of the academic community. Its goal is to validate the user authentication when they try to log into the website.
+└── **EAFIT SSO** (`<<external system>>`): This is the university's Single Sign-On system. It is an external system that has the official records to check if a user belongs to the university community.
+
+---
+
+*Each of the mentioned components is a key and modular piece in the development. This modularity makes them independent and makes maintenance easier in case of errors. Also, the components are related to each other through interfaces (visually represented as connectors and sockets). These interfaces clearly show what service one component offers and what the other needs to work. Every connection is vital for the correct operation of the application.*
+
+### 2. Relationships and Interfaces Description
+
+* **`IDashboard`**: This connects the Web Browser with the Web UI. It allows the user's device to see and use the visual dashboard of the system.
+* **`ILogin`**: This connects the Web UI with the Auth Manager. The user interface uses this connection to send login information and request user verification.
+* **`IOperations`**: This connects the Web UI with the Parking Engine. Through this interface, the frontend asks for real-time parking information to show to the user.
+* **`IData`**: This is a shared connection. Both the Auth Manager and the Parking Engine use it to connect with Data Persistence. It allows them to save or read information from the database.
+* **`IValidation`**: This connects the Auth Manager with the EAFIT SSO. Our system uses this interface to ask the university's server if the student's or employee's login details are correct.
+
+
+### 1.3
 
 # 📌 2. Corporate Identity Manual - Parking EAFIT
 [In the following link, you will find the complete manual](https://canva.link/5k45l9ulseeaye8)
@@ -44,7 +116,11 @@ This document summarizes in a practical way the main characteristics of the **PA
 | **State Colors** | Occupied/Danger (`#ef4444`, `#dc3545`)<br>Available/Success (`#22c55e`, `#198754`)<br>Warning/Maintenance (`#f59e0b`)<br>Information/Primary (`#4b82dc`, `#6d63f2`) |
 | **Typography** | Use of sans-serif font families to ensure readability on screens. Different weights (bold, regular) will be used to organize data and information. |
 
-# 📌 Usability Test Plan: PARKING EAFIT
+# 📌 3 Requirements
+
+The file requirements found in the development branch have been updated to contain the new libraries necessary for the program to function correctly 
+
+# 📌 4 Usability Test Plan: PARKING EAFIT
 
 **System Name and Version**
 PARKING EAFIT - Version: 1.6
@@ -118,7 +194,7 @@ Students, professors, or administrative staff from EAFIT University who use a pr
 > I ask you to please think out loud, tell me everything you are reading, thinking, or if something seems confusing. Do you have any questions before we begin?"
 
 ---
-# 📌 Feedbacks
+# Feedbacks
 ## 1: Initial Observations and UI Notes by user 1
 
 * License Plate Validation
@@ -149,17 +225,42 @@ Students, professors, or administrative staff from EAFIT University who use a pr
 * Questions the change per zone graph.
 * There is no update button.
 * Update previously.
-* Change shades of red, not green-yellow - orange.
+* Change shades of red, not green-yellow-orange.
 * They got confused between Occupation and the total amount of spaces per parking lot.
 * Login types: (Enter license plate) (Do not enter license plate).
 * The amount of cars that enter and cars that leave matters.
 * They really liked the graphs.
 * Add another graph, Depends on the time of day.
 * Support button missing, What does it do?
-* Does it solve the real problem?
-* How does the application...
 * There will absolutely be full parking lots.
 * Inform status.
 * Sensor that updates directly.
 * License plates in each space.
 * A student doesn't care if they lose the "how".
+
+# 📌 5
+### 5.1
+### 5.2
+### 5.3. Retrospective
+
+Based on the feedback and observations gathered from user testing (User 1 and User 2), we have identified key areas of success, features to implement, and bottlenecks to resolve in our upcoming sprints.
+
+**What should we continue to do (best practices)?**
+* **Persistent Navigation:** Keep the navbar always visible. Users noted this was very helpful to prevent them from getting lost within the app.
+* **Clear Data Visualizations:** Continue developing the graphs and the Occupation analysis feature. Both users explicitly mentioned they liked these features and found them "very cool."
+* **Intuitive Home Screen:** Maintain the current ease of discovery on the home screen, as users adapted to it quickly.
+* **Reliable Core Features:** Continue ensuring that main functionalities, like the reporting system, work flawlessly from the first click.
+
+**What should we start doing (process improvements & action items)?**
+* **Implement Strict Input Validation:** We need to overhaul the License Plate validation. Currently, it incorrectly accepts only letters or only numbers. We must also add alerts for "Pico y Placa" restrictions and blocked vehicles.
+* **Fix Broken Components:** Immediately repair the "Contact Support" button, which was reported as non-functional by multiple users.
+* **Enhance Data Clarity & UX:** Clarify the difference between "Current Occupation" and "Total Amount of Spaces" to prevent user confusion. Additionally, consider adding more colors to the home screen for better visual engagement.
+* **Add Requested Analytics:** Develop a new graph that filters data depending on the time of day, and start tracking the flow of cars entering versus leaving.
+* **Implement Wait Time Estimations:** Add a feature to calculate and display the estimated wait time in line when parking lots are completely full.
+* **Improve Update Mechanisms:** Add a manual "Update" button for users, and begin researching/planning the integration of direct sensors for real-time status updates in each space.
+
+**What should we stop doing (process problems and bottlenecks)?**
+* **Stop deploying confusing color schemes:** We need to stop using the current green-yellow-orange gradient for capacity, as it confused users. We should switch to distinct shades of red or a more universally understood color logic.
+* **Stop inadequate error handling (API Limits):** Stop allowing the app to fail silently when "tokens run out." We need to implement better token management or clear error messages for the user.
+* **Stop deploying "Dead Ends":** We must stop pushing UI elements to production (like the Contact button) that do not have backend functionality attached yet, as it frustrates users testing the app.
+* **Stop mixing login flows:** We need to stop confusing users with the login types and make the distinction clearer between entering with a license plate versus entering without one.
