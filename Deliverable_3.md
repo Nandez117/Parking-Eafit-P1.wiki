@@ -78,50 +78,6 @@ The architecture diagram is divided into four main nodes or environments, which 
 # 📌 2. Corporate Identity Manual - Parking EAFIT
 [In the following link, you will find the complete manual](https://canva.link/5k45l9ulseeaye8)
 
-This document summarizes in a practical way the main characteristics of the **PARKING EAFIT** brand. It serves as a guide for creating all graphic elements and applying the corporate identity correctly.
-
-> **"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."**
-
----
-
-## Strategic Identity
-
-| Element | Description |
-| :--- | :--- |
-| **Purpose** | More than just counting cars, the system exists to eliminate the frustration and stress of driving around looking for a space. It allows students and staff to spend their time on what really matters: their studies and their well-being. |
-| **Mission** | To provide students, employees, and security staff at EAFIT with a fast, real-time web platform. This platform makes it easy to find, manage, and control parking spaces, improving internal mobility and reducing traffic on campus. |
-| **Vision** | To become the leading system for smart and sustainable mobility inside the educational institution. We want to evolve into an ecosystem that predicts occupancy and manages the university's physical resources efficiently. |
-| **Values** | **Efficiency:** Information must be accurate and in real-time.<br>**Accessibility:** We design for everyone. The system must be intuitive and easy to use without installing anything.<br>**Security:** We protect information using the institution's infrastructure. |
-| **Tone of Voice** | Direct, conversational, and human. Communication without complex technical words, designed for both a student in a hurry and a security guard working under the sun. |
-
----
-
-## Logo and Visual Guidelines
-
-| Specification | Detail |
-| :--- | :--- |
-| **Composition** | The logo is composed of a hierarchical text block and an iconic element that represents a vehicle. This visually reinforces the concept of smart parking. |
-| **Planimetry** | It has a 15° inclination angle. The total width of the main set is 8.45X. |
-| **Clear Space** | Defined by the variable "X" (which is equal to the total height of the letter P). This ensures breathing space around the logo. |
-| **Rules of Use** | **Allowed:** Use of the original logo, positive and negative versions.<br>**Not Allowed:** Do not change the color, do not change the order of the words, and do not change the direction of the logo. |
-
----
-
-## Color System and Typography
-
-| Category | Colors (Hex Code) |
-| :--- | :--- |
-| **Main Colors** | Corporate Blue (`#0c1d49`)<br>Black (`#000000`)<br>White (`#FFFFFF`) |
-| **Interface Colors (UI)** | Dark Blue (`#0d1b3e`)<br>Text Gray (`#374151`)<br>Light Gray (`#f3f4f6`)<br>Medium Gray (`#64748b`, `#767676`) |
-| **State Colors** | Occupied/Danger (`#ef4444`, `#dc3545`)<br>Available/Success (`#22c55e`, `#198754`)<br>Warning/Maintenance (`#f59e0b`)<br>Information/Primary (`#4b82dc`, `#6d63f2`) |
-| **Typography** | Use of sans-serif font families to ensure readability on screens. Different weights (bold, regular) will be used to organize data and information. |
-
-
-
-
-
-# PARKING EAFIT — Brand Manual & Identity Guide
-
 > **"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."**
 
 This document is the official **Brand Manual** for the PARKING EAFIT system. It serves as the definitive guide for anyone creating graphic materials, interface elements, or communications related to this project. Every visual and editorial decision must align with the standards described here. The complete manual is available at: [Full Brand Manual on Canva](https://canva.link/5k45l9ulseeaye8)
@@ -321,11 +277,8 @@ The logo has multiple approved versions to ensure legibility across different co
 | :--- | :--- |
 | **Primary (Positive)** | Default version. Dark logo on white or light-colored backgrounds. |
 | **Negative (Reversed)** | White logo on dark or colored backgrounds (e.g., Corporate Blue `#0c1d49`). |
-| **Monochrome Black** | For single-color printing or contexts where color is not available. |
-| **Monochrome White** | For white-only printing (embossing, engraving, etc.). |
 
 <img width="404" height="74" alt="image" src="https://github.com/user-attachments/assets/5d38b84c-3160-48ca-9494-bbca0cbebc5c" />
-
 
 ---
 
@@ -363,14 +316,14 @@ Color is one of the most immediate and powerful expressions of brand identity. T
 
 These three colors form the **core identity** of PARKING EAFIT. They appear in the logo, headers, primary UI elements, and official communications.
 
-| Color Name | Hex Code | Visual Sample | Role |
+| Color Name | Hex Code | Role |
 | :--- | :--- | :--- | :--- |
-| **Corporate Blue** | `#0c1d49` | 🟦 *(deep navy blue)* | Primary brand color. Used for logos, headers, key UI elements, and any surface that must convey authority and trust. |
-| **Black** | `#000000` | ⬛ | Used for body text and strong typographic contrast. |
-| **White** | `#FFFFFF` | ⬜ | Used for backgrounds, negative space, and reversed logo applications. |
+| **Corporate Blue** | `#0c1d49` | Primary brand color. Used for logos, headers, key UI elements, and any surface that must convey authority and trust. |
+| **Black** | `#000000` |  Used for body text and strong typographic contrast. |
+| **White** | `#FFFFFF` |  Used for backgrounds, negative space, and reversed logo applications. |
 
-> 📌 **[INSERT COLOR SWATCHES — MAIN COLORS]**
-> *(Place a visual block showing Corporate Blue, Black, and White with their hex codes)*
+<img width="350" height="109" alt="image" src="https://github.com/user-attachments/assets/5e824ad2-2292-43e1-9c08-dae83346d8c7" />
+
 
 **Why this combination?**
 
@@ -382,15 +335,12 @@ Corporate Blue conveys trust, technology, and institutional seriousness — valu
 
 These colors are used exclusively within the product's user interfaces — dashboards, maps, data tables, and navigation elements. They support readability, hierarchy, and accessibility in digital environments.
 
-| Color Name | Hex Code | Visual Sample | Role |
+| Color Name | Hex Code | Role |
 | :--- | :--- | :--- | :--- |
-| **Dark Blue** | `#0d1b3e` | 🟦 *(deep navy)* | Used for sidebars, navigation bars, and dark UI surfaces. Very close to Corporate Blue but slightly more adapted for digital rendering. |
-| **Text Gray** | `#374151` | 🩶 *(dark gray)* | The default color for body text inside the UI. Softer than pure black, reducing eye strain during extended use. |
-| **Light Gray** | `#f3f4f6` | ☁️ *(near white)* | Used for background surfaces, card backgrounds, and alternate row colors in tables. |
-| **Medium Gray** | `#64748b` / `#767676` | 🩶 *(mid gray)* | Used for secondary text, captions, labels, and disabled or inactive states. Both values pass accessibility contrast requirements for secondary text. |
-
-> 📌 **[INSERT COLOR SWATCHES — UI COLORS]**
-> *(Place a visual block showing all four UI colors with their hex codes and usage labels)*
+| **Dark Blue** | `#0d1b3e` |  Used for sidebars, navigation bars, and dark UI surfaces. Very close to Corporate Blue but slightly more adapted for digital rendering. |
+| **Text Gray** | `#374151` |  The default color for body text inside the UI. Softer than pure black, reducing eye strain during extended use. |
+| **Light Gray** | `#f3f4f6` | Used for background surfaces, card backgrounds, and alternate row colors in tables. |
+| **Medium Gray** | `#64748b` / `#767676` | Used for secondary text, captions, labels, and disabled or inactive states. Both values pass accessibility contrast requirements for secondary text. |
 
 ---
 
@@ -398,17 +348,12 @@ These colors are used exclusively within the product's user interfaces — dashb
 
 These colors carry specific **meaning** within the system. They are used to communicate the real-time status of parking spaces and to provide feedback to the user. Their meaning must remain consistent throughout the entire product — never repurpose a state color for decorative use.
 
-| State | Color Name | Hex Code(s) | Visual Sample | Meaning |
+| State | Color Name | Hex Code(s) |  Meaning |
 | :--- | :--- | :--- | :--- | :--- |
-| **Occupied / Danger** | Red | `#ef4444` / `#dc3545` | 🔴 | A parking space is occupied, an action failed, or a critical alert requires attention. |
-| **Available / Success** | Green | `#22c55e` / `#198754` | 🟢 | A parking space is available, an action was completed successfully, or a confirmation is given. |
-| **Warning / Maintenance** | Amber | `#f59e0b` | 🟡 | A space is reserved, under maintenance, or requires attention without being a critical error. Also used for transitional states. |
-| **Information / Primary Action** | Blue | `#4b82dc` / `#6d63f2` | 🔵 | Informational messages, interactive buttons, links, and primary call-to-action elements within the UI. |
-
-> 📌 **[INSERT COLOR SWATCHES — STATE COLORS]**
-> *(Place a visual grid showing all state colors with their names, hex codes, and a brief label for their meaning)*
-
-**Accessibility note:** All state color pairs (especially red/green) must be accompanied by an additional visual indicator (icon, label, or pattern) to remain accessible to users with color vision deficiencies. Do not rely on color alone to communicate state.
+| **Occupied / Danger** | Red | `#ef4444` / `#dc3545` | A parking space is occupied, an action failed, or a critical alert requires attention. |
+| **Available / Success** | Green | `#22c55e` / `#198754` | A parking space is available, an action was completed successfully, or a confirmation is given. |
+| **Warning / Maintenance** | Amber | `#f59e0b` | A space is reserved, under maintenance, or requires attention without being a critical error. Also used for transitional states. |
+| **Information / Primary Action** | Blue | `#4b82dc` / `#6d63f2` |  Informational messages, interactive buttons, links, and primary call-to-action elements within the UI. |
 
 ---
 
@@ -422,18 +367,17 @@ PARKING EAFIT uses **sans-serif typefaces** across all digital interfaces and co
 - **Regular weight** — used for body text, descriptions, labels, and secondary information.
 - **No decorative or serif fonts** — these are not part of the PARKING EAFIT identity and should never appear in official materials.
 
-**Typographic hierarchy (from largest to smallest):**
+**Typography :**
 
-| Level | Usage | Weight |
-| :--- | :--- | :--- |
-| **H1 — Page Title** | Main screen titles | Bold |
-| **H2 — Section Header** | Dashboard section names, card headers | Bold |
-| **H3 — Subsection** | Sub-categories, filter labels | Semi-Bold |
-| **Body** | Descriptions, instructions, general text | Regular |
-| **Caption / Label** | Data labels, timestamps, secondary info | Regular or Light |
+| Level              | Usage                                      | Font Family      | Weight              |
+|--------------------|--------------------------------------------|------------------|---------------------|
+| H1 — Page Title    | Main screen titles                         | Anton            | Bold (Condensed)    |
+| H2 — Section Header| Dashboard sections, card headers           | Inter            | Bold                |
+| H3 — Subsection    | Sub-categories, filter labels              | Inter            | Semi-Bold           |
+| Body               | Descriptions, instructions, general text   | Lexend Deca      | Regular             |
+| Caption / Label    | Data labels, timestamps, secondary info    | Times New Roman  | Regular / Italic    |
 
-> 📌 **[INSERT TYPOGRAPHY SPECIMEN HERE]**
-> *(Place a visual showing the typeface family used, all weights available, and example text at each hierarchy level)*
+<img width="625" height="184" alt="image" src="https://github.com/user-attachments/assets/b4472d7f-0d3c-4e47-91c0-9146a3d32a2e" />
 
 ---
 
