@@ -649,3 +649,9 @@ Based on the feedback and observations gathered from user testing (User 1 and Us
 * **Stop inadequate error handling (API Limits):** Stop allowing the app to fail silently when "tokens run out." We need to implement better token management or clear error messages for the user.
 * **Stop deploying "Dead Ends":** We must stop pushing UI elements to production (like the Contact button) that do not have backend functionality attached yet, as it frustrates users testing the app.
 * **Stop mixing login flows:** We need to stop confusing users with the login types and make the distinction clearer between entering with a license plate versus entering without one.
+
+# 📌 6. API implementation
+
+This section demonstrates the integration and functionality of the API within the system, including how data is retrieved, processed, and displayed in real time.
+
+https://youtu.be/LxcffQ9nLN4
