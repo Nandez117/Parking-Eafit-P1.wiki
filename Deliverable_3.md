@@ -116,6 +116,373 @@ This document summarizes in a practical way the main characteristics of the **PA
 | **State Colors** | Occupied/Danger (`#ef4444`, `#dc3545`)<br>Available/Success (`#22c55e`, `#198754`)<br>Warning/Maintenance (`#f59e0b`)<br>Information/Primary (`#4b82dc`, `#6d63f2`) |
 | **Typography** | Use of sans-serif font families to ensure readability on screens. Different weights (bold, regular) will be used to organize data and information. |
 
+
+
+
+
+# PARKING EAFIT — Brand Manual & Identity Guide
+
+> **"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."**
+
+This document is the official **Brand Manual** for the PARKING EAFIT system. It serves as the definitive guide for anyone creating graphic materials, interface elements, or communications related to this project. Every visual and editorial decision must align with the standards described here. The complete manual is available at: [Full Brand Manual on Canva](https://canva.link/5k45l9ulseeaye8)
+
+---
+
+## Table of Contents
+
+1. [What is PARKING EAFIT?](#1-what-is-parking-eafit)
+2. [Strategic Identity](#2-strategic-identity)
+   - [Purpose](#21-purpose)
+   - [Mission](#22-mission)
+   - [Vision](#23-vision)
+   - [Values](#24-values)
+   - [Tone of Voice](#25-tone-of-voice)
+3. [Logo & Visual Guidelines](#3-logo--visual-guidelines)
+   - [Logo Composition](#31-logo-composition)
+   - [Planimetry & Proportions](#32-planimetry--proportions)
+   - [Clear Space](#33-clear-space)
+   - [Rules of Use](#34-rules-of-use)
+   - [Logo Versions](#35-logo-versions)
+4. [Slogan](#4-slogan)
+5. [Color Palette](#5-color-palette)
+   - [Main Brand Colors](#51-main-brand-colors)
+   - [Interface (UI) Colors](#52-interface-ui-colors)
+   - [State / Semantic Colors](#53-state--semantic-colors)
+6. [Typography](#6-typography)
+7. [Brand Identity in Action — Product Interfaces](#7-brand-identity-in-action--product-interfaces)
+
+---
+
+## 1. What is PARKING EAFIT?
+
+PARKING EAFIT is a **real-time web platform** designed for the EAFIT university community — students, employees, and security staff. Its core function is to provide instant, accurate information about the availability of parking spaces on campus, eliminating the frustration and time wasted driving around looking for a spot.
+
+Unlike traditional parking management tools, PARKING EAFIT is:
+
+- **Web-based** — no app installation required. It works directly from any browser.
+- **Real-time** — information is always up to date.
+- **Role-aware** — different views and controls for students, employees, and security personnel.
+- **Institutionally integrated** — it operates within EAFIT's existing infrastructure to protect data and ensure security.
+
+---
+
+## 2. Strategic Identity
+
+The strategic identity defines *why* the brand exists, *what* it does, *where* it's going, and *how* it communicates. All visual and editorial decisions derive from this foundation.
+
+---
+
+### 2.1 Purpose
+
+> *More than just counting cars.*
+
+The system exists to **eliminate the frustration and stress** of driving around campus looking for a parking space. Every minute spent searching for a spot is a minute taken away from studying, working, or resting. PARKING EAFIT gives that time back to the community.
+
+This is not simply a technical solution — it is a commitment to the well-being of the people who live and work at EAFIT every day.
+
+---
+
+### 2.2 Mission
+
+> *To provide the EAFIT community with a fast, real-time web platform.*
+
+The mission of PARKING EAFIT is to make it easy for students, employees, and security staff to **find, manage, and control parking spaces** on campus. By doing so, it improves internal mobility, reduces traffic congestion, and optimizes the use of university resources.
+
+Key outcomes the mission aims to achieve:
+
+- Reduction in time spent searching for parking.
+- Better distribution of vehicles across available spaces.
+- Improved real-time visibility for security personnel.
+- A seamless, zero-friction experience for the end user.
+
+---
+
+### 2.3 Vision
+
+> *To become the leading system for smart and sustainable mobility inside the educational institution.*
+
+Looking forward, PARKING EAFIT aims to **evolve beyond a simple availability tracker**. The long-term vision is to build an intelligent ecosystem that:
+
+- **Predicts occupancy patterns** based on historical data and recurring schedules.
+- **Manages the university's physical resources** more efficiently through data-driven decisions.
+- **Scales sustainably** to support a growing campus community.
+
+The vision is to transform how mobility is understood and managed in a university context — making EAFIT a model for smart campus infrastructure in Colombia and beyond.
+
+---
+
+### 2.4 Values
+
+The following three values are non-negotiable. Every design decision, every feature, and every communication must reflect them:
+
+| Value | What It Means in Practice |
+| :--- | :--- |
+| **Efficiency** | Information must be accurate and delivered in real-time. There is no room for delays or outdated data. If the system says a spot is available, it must be available. |
+| **Accessibility** | The platform is designed for *everyone* in the EAFIT community — regardless of technical skill level. It must be intuitive, easy to use, and require no installation or prior training. The interface should be equally comfortable for a first-year student on their phone and a security guard working outside. |
+| **Security** | User data is protected by leveraging EAFIT's institutional infrastructure. The system does not collect unnecessary data, and all information is handled with the trust the university community expects. |
+
+---
+
+### 2.5 Tone of Voice
+
+PARKING EAFIT communicates in a way that is:
+
+- **Direct** — no unnecessary filler. Get to the point immediately.
+- **Conversational** — as if a helpful colleague is speaking, not a corporation.
+- **Human** — empathetic to the user's situation. The tone acknowledges that finding parking can be stressful and responds with calm, clear guidance.
+
+**Target audience for communication:**
+- A student who is late for class and needs a spot in under 2 minutes.
+- A security guard managing flow at an entrance, often working in the sun.
+- An employee arriving at peak hours when the lot fills fast.
+
+All three need clarity, speed, and reliability — in that order.
+
+---
+
+## 3. Logo & Visual Guidelines
+
+The PARKING EAFIT logo is the primary visual identifier of the brand. It must always be used correctly to maintain a consistent and professional image across all touchpoints.
+
+---
+
+### 3.1 Logo Composition
+
+The logo is made up of two key elements working together:
+
+1. **A hierarchical text block** — the brand name structured in a typographic arrangement that creates visual order and brand recognition.
+2. **An iconic element** — a graphic symbol that visually represents a vehicle in motion or within a space, reinforcing the concept of smart parking at a glance.
+
+Together, these elements communicate the brand's purpose without needing any explanation.
+
+<img width="301" height="185" alt="image" src="https://github.com/user-attachments/assets/9a1c0a6b-6acf-4bb4-a667-c1ec47356718" />
+<img width="260" height="126" alt="image" src="https://github.com/user-attachments/assets/0465655b-3df1-4b44-8a87-c8c732f52caa" />
+
+---
+
+### 3.2 Planimetry & Proportions
+
+The logo follows strict geometric rules to ensure consistency across all applications:
+
+| Property | Value |
+| :--- | :--- |
+| **Inclination angle** | 15° — applied to the iconic element, giving the logo a sense of movement and dynamism. |
+| **Total width of the main set** | 8.45X — where X is defined as the total height of the capital letter **P** in the logotype. |
+
+These proportions must not be altered under any circumstances. Stretching, compressing, or rotating the logo beyond the defined angle breaks the brand's visual integrity.
+
+<img width="429" height="224" alt="image" src="https://github.com/user-attachments/assets/adfad2bc-911b-46b7-8bb6-b569ee41e0db" />
+
+---
+
+### 3.3 Clear Space
+
+Clear space is the minimum breathing room that must exist around the logo at all times. Nothing — no text, no image, no graphic element — may enter this protected zone.
+
+- **The clear space unit is defined as "X"**, which equals the total height of the capital letter **P** in the logotype.
+- On all four sides of the logo, a minimum margin of **1X** must be maintained.
+
+This rule ensures the logo never feels crowded or visually cluttered, regardless of the context in which it appears.
+
+<img width="429" height="224" alt="image" src="https://github.com/user-attachments/assets/7e19b4d3-f4d3-428f-b92e-f9aa82b1c5c2" />
+
+---
+
+### 3.4 Rules of Use
+
+####  Allowed
+
+- Using the original logo in its approved color versions (see Section 3.5 below).
+- Applying the **positive version** (dark logo on light background).
+- Applying the **negative version** (light logo on dark background).
+- Scaling the logo proportionally (always maintain aspect ratio).
+
+<img width="391" height="128" alt="image" src="https://github.com/user-attachments/assets/22ec9686-5f19-4669-ab82-9f110ae8f3e3" />
+
+####  Not Allowed
+
+- **Do not change the colors** of the logo to anything outside the approved palette.
+- **Do not change the order of the words** in the text block.
+- **Do not change the direction or angle** of the logo elements.
+- **Do not add shadows, gradients, or effects** not included in the original file.
+- **Do not place the logo on busy backgrounds** that reduce legibility.
+- **Do not stretch or compress** the logo disproportionately.
+- **Do not use low-resolution versions** of the logo in print or large-format materials.
+
+<img width="416" height="101" alt="image" src="https://github.com/user-attachments/assets/3a46111d-39ef-43c8-9e6b-25131820b716" />
+
+---
+
+### 3.5 Logo Versions
+
+The logo has multiple approved versions to ensure legibility across different contexts and backgrounds:
+
+| Version | When to Use |
+| :--- | :--- |
+| **Primary (Positive)** | Default version. Dark logo on white or light-colored backgrounds. |
+| **Negative (Reversed)** | White logo on dark or colored backgrounds (e.g., Corporate Blue `#0c1d49`). |
+| **Monochrome Black** | For single-color printing or contexts where color is not available. |
+| **Monochrome White** | For white-only printing (embossing, engraving, etc.). |
+
+<img width="404" height="74" alt="image" src="https://github.com/user-attachments/assets/5d38b84c-3160-48ca-9494-bbca0cbebc5c" />
+
+
+---
+
+## 4. Slogan
+
+The official slogan of PARKING EAFIT is:
+
+> ## *"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."*
+
+This slogan captures the three pillars of the brand promise in a single sentence:
+
+| Element | What It Communicates |
+| :--- | :--- |
+| *"For the EAFIT community"* | The system is exclusive and tailored — it was built specifically for EAFIT, not a generic product. |
+| *"a parking lot made for you"* | It is user-centered. The design decisions always start with the person, not the technology. |
+| *"efficient, safe"* | Direct reference to two of the brand's core values: Efficiency and Security. |
+| *"without driving in circles"* | A human, relatable pain point. Everyone who has circled a parking lot knows this feeling. It grounds the slogan in real life. |
+
+**Usage guidelines for the slogan:**
+
+- The slogan may appear alongside the logo or independently in campaign materials.
+- It must always be reproduced exactly as written — no abbreviations or paraphrasing.
+- The preferred typographic treatment is *italic* to differentiate it from other brand text.
+- It should never be used in a color that conflicts with the brand palette.
+
+---
+
+## 5. Color Palette
+
+Color is one of the most immediate and powerful expressions of brand identity. The PARKING EAFIT palette is divided into three groups, each serving a specific function. Consistency in color usage is essential for a professional and recognizable visual identity.
+
+---
+
+### 5.1 Main Brand Colors
+
+These three colors form the **core identity** of PARKING EAFIT. They appear in the logo, headers, primary UI elements, and official communications.
+
+| Color Name | Hex Code | Visual Sample | Role |
+| :--- | :--- | :--- | :--- |
+| **Corporate Blue** | `#0c1d49` | 🟦 *(deep navy blue)* | Primary brand color. Used for logos, headers, key UI elements, and any surface that must convey authority and trust. |
+| **Black** | `#000000` | ⬛ | Used for body text and strong typographic contrast. |
+| **White** | `#FFFFFF` | ⬜ | Used for backgrounds, negative space, and reversed logo applications. |
+
+> 📌 **[INSERT COLOR SWATCHES — MAIN COLORS]**
+> *(Place a visual block showing Corporate Blue, Black, and White with their hex codes)*
+
+**Why this combination?**
+
+Corporate Blue conveys trust, technology, and institutional seriousness — values aligned with EAFIT's identity. Black and White provide the contrast and simplicity needed for a system that must be read quickly, under any lighting condition.
+
+---
+
+### 5.2 Interface (UI) Colors
+
+These colors are used exclusively within the product's user interfaces — dashboards, maps, data tables, and navigation elements. They support readability, hierarchy, and accessibility in digital environments.
+
+| Color Name | Hex Code | Visual Sample | Role |
+| :--- | :--- | :--- | :--- |
+| **Dark Blue** | `#0d1b3e` | 🟦 *(deep navy)* | Used for sidebars, navigation bars, and dark UI surfaces. Very close to Corporate Blue but slightly more adapted for digital rendering. |
+| **Text Gray** | `#374151` | 🩶 *(dark gray)* | The default color for body text inside the UI. Softer than pure black, reducing eye strain during extended use. |
+| **Light Gray** | `#f3f4f6` | ☁️ *(near white)* | Used for background surfaces, card backgrounds, and alternate row colors in tables. |
+| **Medium Gray** | `#64748b` / `#767676` | 🩶 *(mid gray)* | Used for secondary text, captions, labels, and disabled or inactive states. Both values pass accessibility contrast requirements for secondary text. |
+
+> 📌 **[INSERT COLOR SWATCHES — UI COLORS]**
+> *(Place a visual block showing all four UI colors with their hex codes and usage labels)*
+
+---
+
+### 5.3 State / Semantic Colors
+
+These colors carry specific **meaning** within the system. They are used to communicate the real-time status of parking spaces and to provide feedback to the user. Their meaning must remain consistent throughout the entire product — never repurpose a state color for decorative use.
+
+| State | Color Name | Hex Code(s) | Visual Sample | Meaning |
+| :--- | :--- | :--- | :--- | :--- |
+| **Occupied / Danger** | Red | `#ef4444` / `#dc3545` | 🔴 | A parking space is occupied, an action failed, or a critical alert requires attention. |
+| **Available / Success** | Green | `#22c55e` / `#198754` | 🟢 | A parking space is available, an action was completed successfully, or a confirmation is given. |
+| **Warning / Maintenance** | Amber | `#f59e0b` | 🟡 | A space is reserved, under maintenance, or requires attention without being a critical error. Also used for transitional states. |
+| **Information / Primary Action** | Blue | `#4b82dc` / `#6d63f2` | 🔵 | Informational messages, interactive buttons, links, and primary call-to-action elements within the UI. |
+
+> 📌 **[INSERT COLOR SWATCHES — STATE COLORS]**
+> *(Place a visual grid showing all state colors with their names, hex codes, and a brief label for their meaning)*
+
+**Accessibility note:** All state color pairs (especially red/green) must be accompanied by an additional visual indicator (icon, label, or pattern) to remain accessible to users with color vision deficiencies. Do not rely on color alone to communicate state.
+
+---
+
+## 6. Typography
+
+PARKING EAFIT uses **sans-serif typefaces** across all digital interfaces and communications. Sans-serif fonts were chosen for their superior readability on screens, clean appearance, and modern feel — all consistent with the brand's values of efficiency and accessibility.
+
+**General typographic principles:**
+
+- **Bold / Heavy weight** — used for titles, section headers, key metrics, and any information the user needs to find immediately (e.g., available space count).
+- **Regular weight** — used for body text, descriptions, labels, and secondary information.
+- **No decorative or serif fonts** — these are not part of the PARKING EAFIT identity and should never appear in official materials.
+
+**Typographic hierarchy (from largest to smallest):**
+
+| Level | Usage | Weight |
+| :--- | :--- | :--- |
+| **H1 — Page Title** | Main screen titles | Bold |
+| **H2 — Section Header** | Dashboard section names, card headers | Bold |
+| **H3 — Subsection** | Sub-categories, filter labels | Semi-Bold |
+| **Body** | Descriptions, instructions, general text | Regular |
+| **Caption / Label** | Data labels, timestamps, secondary info | Regular or Light |
+
+> 📌 **[INSERT TYPOGRAPHY SPECIMEN HERE]**
+> *(Place a visual showing the typeface family used, all weights available, and example text at each hierarchy level)*
+
+---
+
+## 7. Brand Identity in Action — Product Interfaces
+
+The following section presents the **main interfaces of the PARKING EAFIT product**, demonstrating how the brand identity elements — logo, color palette, typography, and tone — are applied consistently throughout the user experience.
+
+Each screenshot evidences the integration of:
+
+- The **Corporate Blue (`#0c1d49`)** as the dominant color in navigation and headers.
+- **State colors** (red for occupied, green for available) applied to real-time parking space indicators.
+- **Sans-serif typography** maintaining clear hierarchy across all text elements.
+- **White and Light Gray** backgrounds providing clean, uncluttered reading surfaces.
+- The **logo** appearing in its correct approved version in all relevant contexts.
+
+---
+
+> 📌 **[INSERT SCREENSHOT — Main Dashboard / Home View]**
+> *(Show the main screen a student or employee sees when they open the platform. Highlight the logo placement, color usage, and real-time availability indicators.)*
+
+---
+
+> 📌 **[INSERT SCREENSHOT — Parking Map / Space Availability View]**
+> *(Show the interactive map or grid where users can see which spaces are occupied (red) and which are available (green). This is the core feature of the product.)*
+
+---
+
+> 📌 **[INSERT SCREENSHOT — Security Staff / Admin Panel]**
+> *(Show the interface used by security guards or administrators to manage entries, exits, and space statuses. Demonstrate how the same brand colors and typography apply in a more data-heavy context.)*
+
+---
+
+> 📌 **[INSERT SCREENSHOT — Mobile / Responsive View]** *(if applicable)*
+> *(Show how the interface adapts to smaller screens while maintaining brand consistency.)*
+
+---
+
+> 📌 **[INSERT SCREENSHOT — Login / Authentication Screen]**
+> *(Show the entry point to the platform. This screen often has the highest brand exposure — ensure the logo, slogan, and Corporate Blue are clearly visible.)*
+
+---
+
+*End of Brand Manual — PARKING EAFIT*
+
+---
+
+>  **Full brand manual available at:** [https://canva.link/5k45l9ulseeaye8](https://canva.link/5k45l9ulseeaye8)
+
+
 # 📌 3 Requirements
 
 The file requirements found in the development branch have been updated to contain the new libraries necessary for the program to function correctly 
