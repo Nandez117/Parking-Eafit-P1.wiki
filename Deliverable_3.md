@@ -335,12 +335,12 @@ Corporate Blue conveys trust, technology, and institutional seriousness — valu
 
 These colors are used exclusively within the product's user interfaces — dashboards, maps, data tables, and navigation elements. They support readability, hierarchy, and accessibility in digital environments.
 
-| Color Name | Hex Code | Role |
-| :--- | :--- | :--- | :--- |
-| **Dark Blue** | `#0d1b3e` |  Used for sidebars, navigation bars, and dark UI surfaces. Very close to Corporate Blue but slightly more adapted for digital rendering. |
-| **Text Gray** | `#374151` |  The default color for body text inside the UI. Softer than pure black, reducing eye strain during extended use. |
-| **Light Gray** | `#f3f4f6` | Used for background surfaces, card backgrounds, and alternate row colors in tables. |
-| **Medium Gray** | `#64748b` / `#767676` | Used for secondary text, captions, labels, and disabled or inactive states. Both values pass accessibility contrast requirements for secondary text. |
+| Color Name   | Hex Code              | Role |
+|--------------|----------------------|------|
+| **Dark Blue** | `#0d1b3e`           | Used for sidebars, navigation bars, and dark UI surfaces. Very close to Corporate Blue but slightly adapted for digital rendering. |
+| **Text Gray** | `#374151`           | Default color for body text. Softer than pure black, reducing eye strain during extended use. |
+| **Light Gray** | `#f3f4f6`          | Used for background surfaces, card backgrounds, and alternate row colors in tables. |
+| **Medium Gray** | `#64748b` / `#767676` | Used for secondary text, captions, labels, and disabled or inactive states. Both values meet accessibility contrast requirements. |
 
 ---
 
