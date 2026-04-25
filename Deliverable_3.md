@@ -76,6 +76,7 @@ The architecture diagram is divided into four main nodes or environments, which 
 ### 1.3
 
 # 📌 2. Corporate Identity Manual - Parking EAFIT
+
 [In the following link, you will find the complete manual](https://canva.link/5k45l9ulseeaye8)
 
 > **"For the EAFIT community, a parking lot made for you: efficient, safe, and without driving in circles."**
@@ -348,12 +349,12 @@ These colors are used exclusively within the product's user interfaces — dashb
 
 These colors carry specific **meaning** within the system. They are used to communicate the real-time status of parking spaces and to provide feedback to the user. Their meaning must remain consistent throughout the entire product — never repurpose a state color for decorative use.
 
-| State | Color Name | Hex Code(s) |  Meaning |
-| :--- | :--- | :--- | :--- | :--- |
-| **Occupied / Danger** | Red | `#ef4444` / `#dc3545` | A parking space is occupied, an action failed, or a critical alert requires attention. |
-| **Available / Success** | Green | `#22c55e` / `#198754` | A parking space is available, an action was completed successfully, or a confirmation is given. |
-| **Warning / Maintenance** | Amber | `#f59e0b` | A space is reserved, under maintenance, or requires attention without being a critical error. Also used for transitional states. |
-| **Information / Primary Action** | Blue | `#4b82dc` / `#6d63f2` |  Informational messages, interactive buttons, links, and primary call-to-action elements within the UI. |
+| State                         | Color Name | Hex Code(s)            | Meaning |
+|-------------------------------|------------|------------------------|---------|
+| **Occupied / Danger**         | Red        | `#ef4444` / `#dc3545`  | A parking space is occupied, an action failed, or a critical alert requires attention. |
+| **Available / Success**       | Green      | `#22c55e` / `#198754`  | A parking space is available, an action was completed successfully, or a confirmation is given. |
+| **Warning / Maintenance**     | Amber      | `#f59e0b`              | A space is reserved, under maintenance, or requires attention without being a critical error. Also used for transitional states. |
+| **Information / Primary Action** | Blue    | `#4b82dc` / `#6d63f2`  | Informational messages, interactive buttons, links, and primary call-to-action elements within the UI. |
 
 ---
 
@@ -395,28 +396,24 @@ Each screenshot evidences the integration of:
 
 ---
 
-> 📌 **[INSERT SCREENSHOT — Main Dashboard / Home View]**
+> <img width="955" height="443" alt="image" src="https://github.com/user-attachments/assets/61a450c3-8595-47d2-a0f1-fc4244d7d1a7" />
 > *(Show the main screen a student or employee sees when they open the platform. Highlight the logo placement, color usage, and real-time availability indicators.)*
+
 
 ---
 
-> 📌 **[INSERT SCREENSHOT — Parking Map / Space Availability View]**
+> <img width="413" height="440" alt="image" src="https://github.com/user-attachments/assets/c87357d9-0a50-4963-9f3e-ad2490a85172" />
 > *(Show the interactive map or grid where users can see which spaces are occupied (red) and which are available (green). This is the core feature of the product.)*
 
 ---
 
-> 📌 **[INSERT SCREENSHOT — Security Staff / Admin Panel]**
+> <img width="539" height="440" alt="image" src="https://github.com/user-attachments/assets/447daa7f-3583-4141-be4d-a09c35a1c940" />
 > *(Show the interface used by security guards or administrators to manage entries, exits, and space statuses. Demonstrate how the same brand colors and typography apply in a more data-heavy context.)*
 
 ---
 
-> 📌 **[INSERT SCREENSHOT — Mobile / Responsive View]** *(if applicable)*
-> *(Show how the interface adapts to smaller screens while maintaining brand consistency.)*
-
----
-
-> 📌 **[INSERT SCREENSHOT — Login / Authentication Screen]**
-> *(Show the entry point to the platform. This screen often has the highest brand exposure — ensure the logo, slogan, and Corporate Blue are clearly visible.)*
+> <img width="800" height="307" alt="image" src="https://github.com/user-attachments/assets/1fc3c337-5fcd-4cca-8121-54a096510134" />
+> *(Show charts using brand colors—red for critical states, green for availability, and blue for primary data—ensuring clarity and consistency.)*
 
 ---
 
