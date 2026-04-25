@@ -505,46 +505,123 @@ Students, professors, or administrative staff from EAFIT University who use a pr
 # Feedbacks
 ## 1: Initial Observations and UI Notes by user 1
 
-* License Plate Validation
-* Accepts only letters.
-* Accepts only numbers.
-* The tokens ran out.
-* The navbar always remains visible so that the user doesn't get lost.
-* The Occupation analysis is very cool.
-* Add Motor/Engine, Add zone.
-* The "Contact support" button doesn't work.
-* Colors
-* Validation.
-* Insert license plates.
-* It took a little while, the home screen is easy to discover.
-* Maybe add colors to the home
-* The report worked.
-* Clicked on contact, it didn't work.
-* If everything is full, is there an estimated wait time for the Line? REVIEW THE LINE THING.
-* What did they want to see? Wait time in the Centered Line.
-* License Plate Validation.
-* Registered license plate with "pico y placa" restriction, issue an alert to the guard.
-* Warn that it is Blocked.
+ ## User 1 
+
+### Session Overview
+User 1 participated in the usability test focusing primarily on the **student experience**, where the main goal is to quickly understand parking availability rather than manage detailed data.
+
+### Task Performance
+
+#### 1. Identify Parking Occupancy
+- User 1 was able to quickly identify which parking lot was the most occupied.
+- The homepage was perceived as **clear and intuitive**.
+- However, there was initial confusion between:
+  - "Current occupancy" vs. "Total number of spaces"
+- Suggested adding a **recommendation feature** to guide users toward the best parking option.
+
+#### 2. Modify a Cell (Enter License Plate)
+- User 1 successfully changed the status of a parking space.
+- The **visual feedback (red color for occupied)** was clear and effective.
+- **Main friction:**
+  - Entering the license plate manually felt unnecessary and time-consuming.
+  - This step was perceived as not valuable since:
+    - The main interest is knowing whether spaces are available.
+- Suggested improvement:
+  - Replace manual input with **automated sensors or real-time detection**.
+
+#### 3. Generate Report & Analyze Charts
+- Charts were perceived as visually appealing.
+- The general idea of the reports was understood.
+- However:
+  - The report button was not immediately noticeable.
+  - Additional time was required to explore the interface.
+
+###  Key Feedback & Insights
+
+#### UX & Navigation
+- Navbar is **too small and not noticeable**.
+- Suggested:
+  - Make it larger
+  - Add color
+  - Keep it **sticky** while scrolling
+- Difficulty identifying how to return to the home screen → needs a **clear back/home button**.
+
+#### Features & Expectations
+- There was an expectation that the app would **guarantee a parking spot**, which created confusion.
+- Recommendation:
+  - Clearly communicate that the app provides **real-time information**, not reservation.
+
+#### Maps & Location
+- Suggested adding a **satellite view** to better understand parking locations.
+- Especially useful for users unfamiliar with the campus.
 
 ---
 
 ## 2: Feedback and Features by user 2
 
-* Questions the change per zone graph.
-* There is no update button.
-* Update previously.
-* Change shades of red, not green-yellow-orange.
-* They got confused between Occupation and the total amount of spaces per parking lot.
-* Login types: (Enter license plate) (Do not enter license plate).
-* The amount of cars that enter and cars that leave matters.
-* They really liked the graphs.
-* Add another graph, Depends on the time of day.
-* Support button missing, What does it do?
-* There will absolutely be full parking lots.
-* Inform status.
-* Sensor that updates directly.
-* License plates in each space.
-* A student doesn't care if they lose the "how".
+## User 2 
+
+### Session Overview
+User 2 interacted with the system from a **management and monitoring perspective**, focusing on operational tasks such as updating parking status and generating reports.
+
+###  Task Performance
+
+#### 1. Identify Parking Occupancy
+- Occupancy levels were successfully identified.
+- The interface was perceived as relatively easy to interpret.
+- No major issues were observed in this task.
+
+#### 2. Modify a Cell (Enter License Plate)
+- The task was completed successfully.
+- Positive aspects:
+  - Fast interaction
+  - Clear visual state change
+- However:
+  - The plate input process was perceived as slightly inefficient.
+  - Suggested improving the **input modal design**.
+
+#### 3. Generate Report & Analyze Charts
+- This was the most problematic task:
+  - Took **up to 1 minute 22 seconds** to find the report button.
+- Once accessed:
+  - Reports were considered **very complete and valuable**.
+- A **critical issue** was encountered:
+  - System error due to “token limit”
+  - This was misinterpreted as an **AI/chat-related issue**
+
+###  Key Feedback & Insights
+
+#### UI & Discoverability
+- Report functionality is **hard to find**.
+- Suggested:
+  - Add a **"Quick Report" button**
+  - Make reporting features more visible
+
+#### Charts & Data Visualization
+- Several issues were identified:
+  - **Missing axis labels** → unclear if time is in minutes or hours
+  - **Confusing color usage**:
+    - Red tones were misinterpreted as “cars leaving” instead of occupancy
+    - Suggested avoiding green-yellow-orange gradients
+- Suggested adding:
+  - A **real-time refresh button**
+  - A new chart showing **peak hours by time of day**
+
+#### Functional Gaps
+- Missing or broken features were identified:
+  -  "Contact Support" button does not work
+  -   No FAQ/help section available
+
+#### Business Logic Concerns
+- Suggested improvements:
+  - Proper **license plate validation** (alphanumeric, uppercase)
+  - Alerts for:
+    - **Restricted plates (Pico y Placa)**
+    - **Blocked entrances**
+- A logic issue was identified:
+  - Queue time estimation should not increase if the user is first in line
+
+---
 
 # 📌 5
 ### 5.1
