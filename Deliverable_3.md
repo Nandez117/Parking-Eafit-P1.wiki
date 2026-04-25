@@ -396,13 +396,13 @@ Each screenshot evidences the integration of:
 
 ---
 
-> <img width="955" height="443" alt="image" src="https://github.com/user-attachments/assets/61a450c3-8595-47d2-a0f1-fc4244d7d1a7" />
+> **<img width="955" height="443" alt="image" src="https://github.com/user-attachments/assets/61a450c3-8595-47d2-a0f1-fc4244d7d1a7" />**
 > *(Show the main screen a student or employee sees when they open the platform. Highlight the logo placement, color usage, and real-time availability indicators.)*
 
 
 ---
 
-> <img width="413" height="440" alt="image" src="https://github.com/user-attachments/assets/c87357d9-0a50-4963-9f3e-ad2490a85172" />
+> **<img width="413" height="440" alt="image" src="https://github.com/user-attachments/assets/c87357d9-0a50-4963-9f3e-ad2490a85172" />**
 > *(Show the interactive map or grid where users can see which spaces are occupied (red) and which are available (green). This is the core feature of the product.)*
 
 ---
