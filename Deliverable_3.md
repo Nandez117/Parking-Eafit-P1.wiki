@@ -77,6 +77,12 @@ The architecture diagram is divided into four main nodes or environments, which 
 
 <img width="651" height="477" alt="image" src="https://github.com/user-attachments/assets/8f030ae0-8ecd-4d24-83b0-3b83e598bd23" />
 
+**Changes and Improvements for Sprint 3:**
+To improve the technical rigor of our database model, we maintained the visual schema but explicitly defined the following strict constraints in our technical specification table below:
+1. **Primary and Foreign Keys:** We explicitly detailed the `PK` (Primary Key - yellow key icons) and `FK` (Foreign Key - red diamond icons) relationships to show the exact dependencies between tables.
+2. **Data Rules (Constraints):** We defined strict `NOT NULL` rules for all required fields in the specification to prevent errors and keep our data consistent. 
+3. **Audit Table Rigor:** We specified that the `StatusUpdate` table acts as an immutable log to track exactly which `AdminUser` changes the status of a `ParkingSpace`.
+
 | Entity | Description | Key Role | Technical Constraints & Relationships |
 | :--- | :--- | :--- | :--- |
 | **ParkingLot** | Main entity grouping the parking spaces (cells). | Primary entry point for occupancy queries via `idParkingLot`. | **PK:** `idParkingLot`. Fields (`name`, `location`, `total_spaces`) must be `NOT NULL`. Has a **1:N** relationship with `ParkingSpace`. |
@@ -950,7 +956,7 @@ Based on the feedback and observations gathered from user testing (User 1 and Us
 * **Stop deploying "Dead Ends":** We must stop pushing UI elements to production (like the Contact button) that do not have backend functionality attached yet, as it frustrates users testing the app.
 * **Stop mixing login flows:** We need to stop confusing users with the login types and make the distinction clearer between entering with a license plate versus entering without one.
 
-# 📌 6. API implementation
+# 📌 6. Sprint Review & Demo
 
 This section demonstrates the integration and functionality of the API within the system, including how data is retrieved, processed, and displayed in real time.
 
