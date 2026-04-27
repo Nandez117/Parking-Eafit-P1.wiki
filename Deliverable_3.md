@@ -428,79 +428,6 @@ Each screenshot evidences the integration of:
 
 The file requirements found in the development branch have been updated to contain the new libraries necessary for the program to function correctly 
 
-# 📌 4 Usability Test Plan: PARKING EAFIT
-
-**System Name and Version**
-PARKING EAFIT - Version: 1.6
-
-### General Objective
-Validate that a user, upon accessing the platform directly, can intuitively understand the main dashboard information and locate real-time parking space availability in less than 2 minutes, without requiring technical assistance.
-
-### Features or Modules to Evaluate
-1. **Monitoring Module:** Visualization of the main dashboard and real-time space availability.
-2. **General Navigation Module:** Interaction with the dashboard's visual elements.
-
-### Out of Scope Features
-1. System administration panel. (User role differentiation)
-2. "Forgot my password" or email recovery flow.
-3. Account creation, registration, and login.
-
-### Entry Criteria (Prerequisites)
-- The web system must be deployed (locally) and free of code errors.
-- Secure and stable network connection.
-- The database must be initialized.
-- Laptop with access to an updated web browser (Chrome, Firefox, Edge).
-- Distraction-free testing environment.
-
-### Exit Criteria (Completion Conditions)
-- The user has interacted with the dashboard and responded to the requested task.
-- The evaluator has recorded comprehension times and observations.
-
-### User Profile to Evaluate
-Students, professors, or administrative staff from EAFIT University who use a private vehicle (car) to commute to the university campus.
-
-**Relevant User Characteristics:**
-- **Age:** Between 16 and 40 years old.
-- **Technological Experience Level:** Basic to Intermediate (frequent use of smartphones, social networks, and university platforms like Interactiva).
-- **Prior Knowledge:** Knows how to use a mouse and keyboard.
-
-### Success Metrics (Quantitative)
-- **Reach:** 2 users successfully access the page and determine which zone has available parking spots without asking questions.
-- **Comprehension Time:** Time measured from when the user sees the dashboard until they successfully identify availability. *Target goal: < 1 minute.*
-- **Interpretation Errors:** Number of times the user misinterprets the information (e.g., confuses occupied spots with free spots).
-
-### Usability Indicators (Qualitative)
-- **Effectiveness:** Did the user manage to understand the parking information correctly?
-- **Efficiency:** How quickly did they find the needed data?
-- **Satisfaction:** How clear, readable, and visually pleasing did they find the data presentation?
-
-### Scales or Instruments to Use
-- **Non-participatory direct observation:** Taking physical notes on facial expressions, comments, and behavior.
-- **Stopwatch:** To measure execution times.
-- **Post-test questionnaire (1-5 Likert Scale):** The user will be asked: *"How easy was it to create your account? (1 = Very difficult, 5 = Very easy)"* and *"How attractive did you find the platform's design?"*.
-
-### Test Procedure Description
-1. **Introduction:** Welcome the user and explain the dynamics.
-2. **Contextualization:** Provide a fictional scenario: *"You arrive at EAFIT in your car, open this web page, and need to quickly know which parking zone you should head to. Your mission is to tell me which parking lot has the most free spots right now."*
-3. **Single Task Execution:** The user observes the dashboard and interacts with it to search for the availability information.
-4. **Closure:** Stop the stopwatch as soon as the user gives their answer, conduct a short interview about what they thought of the interface, and administer the satisfaction survey.
-
-### Evaluator's Role
-- Act as a passive observer.
-- Do not intervene, do not give hints on where to click, and do not guide the user.
-- Can only speak to encourage the user to think out loud (e.g., *"What are you thinking right now?"* or *"Why did you hesitate on that button?"*).
-- Will only intervene in case of a critical system error that completely blocks the test.
-
----
-
-### Instructions for the User
-
-> "Hello, thank you for helping us. Today we are going to test the design of a platform called PARKING EAFIT. I am going to ask you to look at the screen and find certain information about the parking lots. 
->
-> I want to clarify something very important: **We are evaluating the system, not you.** Don't worry about making mistakes because there are no wrong answers. If you feel lost, the problem is with the design, not you. 
->
-> I ask you to please think out loud, tell me everything you are reading, thinking, or if something seems confusing. Do you have any questions before we begin?"
-
 ---
 # Feedbacks
 ## 1: Initial Observations and UI Notes by user 1
@@ -622,9 +549,354 @@ User 2 interacted with the system from a **management and monitoring perspective
   - Queue time estimation should not increase if the user is first in line
 
 ---
+# 📌 4 Usability & User Experience Acceptance Test
+### 4.1 System Information
+**Parking EAFIT - Version 1.6**
 
-# 📌 5
-### 5.1
+### 4.2 General Objective of the Test
+* Validate that the administrator user, upon entering the platform directly, can intuitively interpret the information presented on the main panel (Dashboard).
+* Verify that the user can identify real-time parking space availability in less than two minutes without requiring technical assistance.
+* Verify that the user is capable of modifying the status of a parking cell in a specific parking lot.
+* Evaluate the system's ability to generate a report for a specific parking lot correctly and comprehensibly.
+
+### 4.3 Scope of Evaluation
+**Out of Scope Functionalities:**
+* System user panel (User role differentiation).
+* "Forgot my password" flow or email recovery.
+* Account creation, registration, and login.
+* Contact Support module functionality.
+
+**Functionalities / Modules to be Evaluated:**
+* **Monitoring Module:** Advanced visualization of the main panel and detailed tracking of space availability.
+* **General Navigation Module:** Interaction with visual dashboard elements that are not directly related to the evaluation tasks.
+* **Report Generation Module:** Generation of reports by the administrator user for a specific parking lot or a general comparison of all of them.
+* **Parking Management:** Functionality to modify and update the status of individual parking cells within specific lots.
+
+### 4.4 Input and Output Criteria
+
+**Entry Criteria:**
+* The web system must be deployed locally and be free of code errors.
+* A secure and stable network connection must exist.
+* The database must be correctly initialized.
+* A laptop with access to an updated web browser (Chrome, Firefox, or Edge) will be used.
+* The testing environment must be free of distractions to ensure user concentration.
+
+**Exit Criteria:**
+* The user has attempted and/or completed the tasks defined in the test script.
+* The evaluator has recorded times, errors, and observations during execution.
+* The user has expressed a clear level of satisfaction through verbal and/or gestural comments.
+
+### 4.5 User Profile Definition
+
+**User Type to be Evaluated:** Students, professors, or administrative staff of EAFIT University who use a private vehicle (car) to commute to the university campus.
+
+**Relevant User Characteristics:**
+* **Age range:** Between 16 and 40 years old.
+* **Technical skill level:** Basic to Intermediate (frequent use of smartphones, social networks, and university platforms like Interactiva).
+* **Previous experience with similar systems:** Medium.
+* **Context of use (mobile device, desktop, environment):** Primarily from laptops or mobile devices, in university environments with a stable internet connection.
+
+### 4.6 Success Metrics 
+* **Task Completion Rate (%):** At least two users manage to log into the platform and correctly determine the zone with available spaces without requiring technical assistance.
+* **Time per Task (seconds/minutes):** Measured from the moment the user views the dashboard until they identify space availability. Target: Less than 2 minutes.
+* **Error Rate:** Number of instances where the user misinterprets system information, such as confusing occupied spaces with available ones.
+* **User Satisfaction Level:** Qualitative evaluation based on the user's verbal and gestural reactions during the test, complemented by a short post-test survey.
+
+### 4.7 Usability Indicators
+
+* **Learnability:** Determines how quickly the user becomes familiar with the interface and can perform tasks without assistance.
+* **Effectiveness:** Evaluates whether the user correctly understands the parking space information and completes tasks without errors or confusion.
+* **Efficiency:** Measures the speed with which the user finds the necessary information, such as space availability, minimizing time and required steps.
+* **Error Prevention and Recovery:** Observes the system's ability to avoid interpretation errors and offer clear mechanisms to correct them when they occur.
+* **Memorability:** Evaluates whether the user can easily remember how to perform the main tasks after a period without using the system.
+* **Satisfaction:** Analyzes the user's perception regarding the clarity, readability, and visual appeal of the data presentation on the dashboard.
+
+### 4.8 Scales and Instruments
+To evaluate the system's usability, the following tools and instruments will be used to obtain a proper assessment, combining both quantitative and qualitative methods.
+
+**Post-test Questionnaire (Likert Scale 1–5):** At the end of the test, a brief questionnaire will be administered to measure user satisfaction and perception regarding the system's ease of use and visual design.
+*Examples of questions:*
+* How attractive did you find the platform's design?
+* How easy was it to understand the information presented on the dashboard?
+* How intuitive did you find navigating the platform?
+* How clear was it to identify available spaces on the map or list?
+* How consistent was the use of colors, icons, and text to represent availability?
+
+**Non-participatory Direct Observation:** The evaluator will take physical notes on facial expressions, comments, and user behavior during task execution, without intervening in the process.
+
+**Chronometer:** Used to measure the execution times of each task, allowing for the calculation of efficiency and average comprehension time.
+
+**Observation Checklist:** Used to record behaviors, errors, times, and reactions during the test, complementing the information obtained through direct observation and the questionnaire.
+
+**General Aspects**
+- [ ] The user understood the task without asking for clarifications.
+- [ ] The user navigated the dashboard intuitively.
+- [ ] The user correctly identified available spaces.
+- [ ] The user made interpretation errors (specify which ones).
+- [ ] The user managed to complete the task within the expected time (< 1 minute). (Applicable to all)
+
+**Behavior and Attitude**
+- [ ] Shows expressions of satisfaction or frustration.
+- [ ] Makes spontaneous comments about the interface or design.
+- [ ] Requests help or guidance during the test.
+- [ ] Becomes distracted or loses focus on the task.
+
+**Final Evaluation**
+- [ ] Level of satisfaction expressed verbally or through gestures.
+- [ ] Additional observations from the evaluator.
+
+### 4.9 Test Procedure Description
+
+The test procedure will be developed following the stages described below:
+
+* **Introduction and User Orientation:**
+The user is welcomed, and the purpose of the test and the general dynamics are briefly explained. It is clarified that the objective is to evaluate the ease of use and comprehension of the system, not the user.
+
+* **Task Explanation:**
+A fictional scenario is presented to guide the interaction:
+*"You arrive at EAFIT in your car, you open this website, and you need to quickly know which parking zone you should head to. Your mission is to tell me which parking lot has the most free spots at this moment."*
+
+* **User Task Execution:**
+The user observes the dashboard and interacts with the platform to identify parking space availability. During this stage, the evaluator performs non-participatory direct observation and records behaviors, expressions, and execution times using a chronometer.
+
+* **Observation and Data Collection:**
+The results obtained are documented, including comprehension time, interpretation errors, and relevant observations regarding the user's interaction with the interface.
+
+* **Closing and Post-test Evaluation:**
+The chronometer is stopped once the user gives their answer. Subsequently, a brief interview regarding the general perception of the interface is conducted, and the satisfaction questionnaire (Likert Scale 1–5) is applied to evaluate the user experience.
+
+### 4.10 Evaluator Role
+
+The evaluator is responsible for ensuring the correct development of the test session and the objective collection of data. Their functions are detailed below:
+* **Provide instructions:** Present the initial scenario to the user and briefly explain the test dynamics, ensuring they understand the purpose.
+* **Observe user behavior:** This encompasses the reactions or comments made by the user while executing the test.
+* **Encourage "Think Aloud":** If the user remains silent for a long period, the evaluator may intervene with neutral questions such as: “What are you thinking right now?” or “What do you expect to happen if you click there?”, to better understand the user's thought process.
+* **Record evidence:** Take note of execution times, errors made, spontaneous comments, and the user's gestural or verbal reactions during the test.
+* **Manage the closing:** Apply the data collection instruments (Likert questionnaire and open questions) once the interaction is over and thank the user for their participation.
+* **Avoid influencing user decisions:** Avoid any type of influence or suggestion that could alter the user's decisions or modify their behavior during the test.
+
+### 4.11 Instructions for the User
+
+Before starting the test, the evaluator will give the following indications to the participant:
+*"Hello, thank you for helping us with this evaluation. Today we are going to test the design of a platform called PARKING EAFIT. I want to clarify something very important before we start: we are evaluating the system, not you. Do not worry about making mistakes, because there are no incorrect answers in this test. If at any moment you feel lost or confused, the problem lies with the design, not you."*
+
+*"I ask you to think out loud: comment on everything you are reading, thinking, or if something results confusing. This will help us better understand your experience."*
+
+*"You will have three tasks that will be told to you as you finish each one."*
+
+**Tasks:**
+1. Find the parking lot with the most availability at the moment.
+2. Change the status of a cell in parking lot X (Lots will be changed to test different areas).
+3. Generate a report for a single parking lot.
+
+*"Do you have any questions before we begin?"*
+
+### 4.12 Test Execution Results (Minimum Two Users)
+Profile descriptions were made based on what the user was going to reflect or simulate for the test. Feedback provided by users was also included.
+
+#### Group 1: Luis Miguel and Felipe
+**Profile Description:** Students from the EAFIT community aged between 18 and 22. They have a low level of familiarity with systems similar to PARKING EAFIT. Private vehicle drivers used for commuting to the University.
+
+**Tasks Performed:**
+1. Find the parking lot with the most availability at the moment.
+2. Change the status of a parking cell.
+3. Generate a report for a single parking lot.
+
+**Metrics Collected:**
+* **Execution Time:** 45.02 seconds to identify status (identification in Engineers); 27.03 seconds to modify status; 43.02 seconds to generate the report.
+* **User Errors:** They exhausted the system tokens while trying to generate the report. They initially thought the interface was meant for interacting with an Artificial Intelligence.
+* **Completion Rate:** 100% (Successfully changed status, evaluated metrics, and generated reports).
+* **Usability Scores (Likert Scale 1-5):**
+  **Average: 4.6 / 5**
+
+| Criterion | Score |
+| :--- | :---: |
+| Attractiveness (General platform design) | 5 |
+| Ease of Use (Dashboard comprehension) | 5 |
+| Intuitiveness (Platform navigation) | 4 |
+| Clarity (Identification of spaces in the list) | 5 |
+| Consistency (Use of colors, icons, and texts) | 4 |
+
+**Usability Questionnaire Responses:**
+* **How attractive did you find the platform's design?** Very attractive. They mentioned the home page is "perfect" and described the platform overall as "very cool" (muy bacana).
+* **How easy was it to understand the information presented on the dashboard?** Very easy. They liked the charts very much and were able to evaluate metrics without issues, noting that it has "many functionalities."
+* **How intuitive did you find navigating the platform?** Mostly intuitive, but with opportunities for improvement. They suggested the navigation menu (navbar) should always remain visible (fixed) when scrolling so the user doesn't get lost.
+* **How clear was it to identify available spaces on the map or list?** Very clear. They were able to quickly identify availability and proceeded to modify cells without hesitation.
+* **How consistent was the use of colors, icons, and text to represent availability?** Consistent. They immediately noticed the visual changes when modifying a cell's status, though they suggested a clear differentiation (with icons or sections) for motorcycles.
+
+**Observations and Difficulties Encountered:**
+The home page seemed very easy and perfect. They tested validation by entering only numbers or only letters in the license plate field, and it worked. Therefore, they suggested adding a restriction to only accept real license plate formats.
+
+#### Group 2: Nicolás and Tomás
+**Profile Description:** Students from the EAFIT community aged between 18 and 22. They have a medium level of familiarity with systems similar to PARKING EAFIT. Passengers (co-pilots) of private vehicles used to commute to the university.
+
+**Tasks Performed:**
+1. Find the parking lot with the most availability at the moment.
+2. Change the status of a parking cell.
+3. Generate a report for a single parking lot.
+
+**Metrics Collected:**
+* **Execution Time:** 22.27 seconds to identify status (identification in Engineers); 19.05 seconds to modify status; 36.94 seconds to generate the report.
+* **User Errors:** They attempted to use the "Contact Support" button, which was out of scope at the time of the test.
+* **Completion Rate:** 100%. They successfully generated the report and completed all tasks.
+* **Usability Scores (Likert Scale 1-5):**
+  **Average: 4.0 / 5** (Qualitative perception of the report as "incredible" and "very complete").
+
+| Criterion | Score |
+| :--- | :---: |
+| Attractiveness (General platform design) | 4 |
+| Ease of Use (Dashboard comprehension) | 4 |
+| Intuitiveness (Platform navigation) | 4 |
+| Clarity (Identification of spaces in the list) | 5 |
+| Consistency (Use of colors, icons, and texts) | 3 |
+
+**Usability Questionnaire Responses:**
+* **How attractive did you find the platform's design?** Attractive and functional. They rated the report view as "incredible" and "very complete," although they noted the visual part of the charts requires adjustments.
+* **How easy was it to understand the information presented on the dashboard?** They had specific difficulties. They mentioned that the "latest change by zone" chart confused them regarding whether cars were occupying spaces or leaving.
+* **How intuitive did you find navigating the platform?** Moderately intuitive. They quickly discovered the functions but noticed the lack of an "Update" button to refresh data without reloading, and pointed out the issue with the support button.
+* **How clear was it to identify available spaces on the map or list?** Very clear. In just 22 seconds, they identified that the Engineers' parking lot was the fullest.
+* **How consistent was the use of colors, icons, and text to represent availability?** Not very consistent in the statistics section. They strongly questioned the use of "shades of red" in the charts, suggesting more standard and intuitive colors (green, yellow, red) or adding descriptions.
+
+**Observations and Difficulties Encountered:**
+They identified a logical flaw in the "wait time" calculation, as the system does not account for whether the user is first in line when the lot is full. They suggested implementing alerts for "Pico y Placa" restrictions, adding warnings if an entrance is blocked, differentiating motorcycles in the Languages lot, changing the shades of red in charts, and adding a refresh button.
+
+***
+
+#### Group 3: Samuel and Julián
+**Profile Description:** Students from the EAFIT community aged between 18 and 22. They have a low level of familiarity with systems similar to PARKING EAFIT. Private vehicle drivers.
+
+**Tasks Performed:**
+1. Find the parking lot with the most availability at the moment.
+2. Change the status of a parking cell.
+3. Generate a report for a single parking lot.
+
+**Metrics Collected:**
+* **Execution Time:** 55.17 seconds to identify status (they initially chose to see what each part of the card shown on the home panel corresponded to); 19.04 seconds to modify status; 58.87 seconds to generate the report.
+* **User Errors:** None.
+* **Completion Rate:** 100%.
+* **Usability Scores (Likert Scale 1-5):**
+  **Average: 3.8 / 5**
+
+| Criterion | Score |
+| :--- | :---: |
+| Attractiveness (General platform design) | 5 |
+| Ease of Use (Dashboard comprehension) | 4 |
+| Intuitiveness (Platform navigation) | 3 |
+| Clarity (Identification of spaces in the list) | 4 |
+| Consistency (Use of colors, icons, and texts) | 3 |
+
+**Usability Questionnaire Responses:**
+* **How attractive did you find the platform's design?** Practical, but they felt the interaction design requires too many steps. They focused more on utility than aesthetics.
+* **How easy was it to understand the information presented on the dashboard?** Easy, but they suggested that information would be more useful if a peak-hour chart were added to better understand the parking lot's state.
+* **How intuitive did you find navigating the platform?** They felt there was friction. They mentioned that typing the license plate is an "extra step that wastes time," suggesting that navigation and interaction should be more automated (e.g., using sensors).
+* **How clear was it to identify available spaces on the map or list?** Clear. They identified the number of available spots without issue (mentioning the Engineering parking lot).
+* **How consistent was the use of colors, icons, and text to represent availability?** Consistent for the current view, but they questioned if the graphic interface truly solves the underlying problem or if it should focus on more direct alerts.
+
+**Observations and Difficulties Encountered:**
+They quickly identified availability in Engineering. They expressed that manual license plate entry is a time-consuming extra step and suggested using sensors instead. They questioned the real value of the app ("How does it ensure you have a spot?"), clarifying that the focus should strictly be on informing the status. They suggested adding a chart that varies by time of day.
+
+***
+
+#### Group 4: Samuel and Samuel
+**Profile Description:** Students from the EAFIT community aged between 18 and 22. Low familiarity with the system. One driver and one non-driving visitor.
+
+**Tasks Performed:**
+1. Find the parking lot with the most availability at the moment.
+2. Change the status of a parking cell.
+3. Generate a report for a single parking lot.
+
+**Metrics Collected:**
+* **Execution Time:** 26.34 seconds to identify status; 33.11 seconds to modify status; 56.04 seconds to generate the report.
+* **User Errors:** They got lost looking for how to generate the report and mentioned the process "is not intuitive."
+* **Completion Rate:** 100%, though with significant delays in the last task.
+* **Usability Scores (Likert Scale 1-5):**
+  **Average: 3.0 / 5**
+
+| Criterion | Score |
+| :--- | :---: |
+| Attractiveness (General platform design) | 3 |
+| Ease of Use (Dashboard comprehension) | 2 |
+| Intuitiveness (Platform navigation) | 3 |
+| Clarity (Identification of spaces in the list) | 4 |
+| Consistency (Use of colors, icons, and texts) | 3 |
+
+**Usability Questionnaire Responses:**
+* **How attractive did you find the platform's design?** They felt it lacks identity and visual aids. They suggested using "more EAFIT colors" and adding a satellite image for better orientation.
+* **How easy was it to understand the information presented on the dashboard?** Not very easy. Although they liked the statistics, the chart axes were unlabeled, so they didn't know if the numbers represented minutes or hours.
+* **How intuitive did you find navigating the platform?** Not very intuitive. They got lost looking for the reports button, indicated the navigation menu (navbar) was too small, and explicitly requested a back arrow to return to the home page.
+* **How clear was it to identify available spaces on the map or list?** Clear regarding numbers (identified Engineering), but spatially confusing. They expressed that a user unfamiliar with the lots needs visual references (like a satellite map) to know where they are.
+* **How consistent was the use of colors, icons, and text to represent availability?** Requires improvement. They mentioned the need to use "colors that differentiate" tasks better and to make navigation buttons much larger with background colors to stand out.
+
+**Observations and Difficulties Encountered:**
+The chart axes generated confusion as they didn't know if the times were in minutes or hours. Having trouble finding the reporting area, they suggested adding a specific and more visible button to download the PDF. They recommended adding a back arrow, using more representative colors, and placing a satellite image to guide users who do not frequent the university parking lots.
+
+### 4.13 Results Analysis
+
+**Comparative User Analysis**
+In general, all four user groups (all students and/or drivers from the EAFIT community aged 18 to 22) successfully completed 100% of the assigned tasks. However, the perception of the platform varied significantly depending on their approach while interacting with the system. While Group 1 and Group 2 had a smoother experience and rated the system with high averages (4.6/5 and 4.0/5 respectively), Groups 3 and 4 (with averages of 3.8/5 and 3.0/5) were more critical regarding interaction friction (such as manual license plate entry) and the lack of visual and navigation aids.
+
+**Common Usability Issues**
+Based on observations, several friction patterns were identified in the interface:
+* **General Navigation (Navbar):** Several users agreed that the navigation menu is too small and disappears when scrolling. Additionally, there was a lack of a clear button or arrow to return to the home page quickly.
+* **Chart Visualization:** There was general confusion in interpreting statistical data. Users did not understand if the axes represented minutes or hours. Likewise, the "latest change by zone" chart generated visual confusion due to the use of red shades that are not intuitively associated with availability.
+* **System Feedback:** Absence of an "Update" button to refresh data.
+
+**Differences in Performance**
+Execution time and the way tasks were approached revealed different mental models among users:
+* **Availability Identification:** Group 2 was the fastest, identifying availability in "Ingeniería" in just 22.27 seconds. In contrast, Group 3 took 55.17 seconds because they spent initial time exploring and interpreting the meaning of each card on the home panel.
+* **Report Generation:** While Group 1 and Group 2 managed to generate reports efficiently (43.02s and 36.94s), Group 4 had significant delays (56.04s) by getting lost looking for the button, labeling the process as "unintuitive."
+
+**System Strengths**
+* **Main Panel Clarity:** All users managed to correctly identify available spaces at first glance of the list/map without requiring assistance.
+* **Success Rate:** The platform functionally meets its main objective, reflected in a 100% completion rate for all missions.
+* **Report Quality:** Once the functionality was discovered, users highly valued the completeness of the reports, describing them as "incredible" and "very complete."
+
+**Critical Pain Points**
+* **Manual Data Entry:** Requiring the administrator user to manually type the license plate to change a cell's status was seen as a "time-wasting extra step." The value of this manual interaction was questioned, suggesting it should be automated through sensors at the parking entrance.
+* **Technical Limits:** System token exhaustion (API) failure during Group 1's test.
+    * *Clarification:* Group 1 eventually managed to view the report generated by the system, although there was a slight delay during the initial generation.
+* **Lack of Spatial Context:** For users who are not frequent visitors to the parking lots, simply mentioning the zone (e.g., "Ingeniería" or "Idiomas") is insufficient. The lack of an interactive map or satellite image for spatial orientation was noted by these users.
+
+---
+
+### 4.14 Conclusions and Improvement Opportunities
+
+**Usability Expectations Fulfillment**
+The Parking EAFIT system partially meets usability expectations. From a functional perspective, the system is successful: the task completion rate was 100%, demonstrating that users can easily identify parking availability, modify cell status, and generate reports. The initial dashboard is clear and fulfills its primary goal of informing. However, from a User Experience (UX) perspective, the system presents areas for improvement. The lack of intuitiveness in statistical charts, menu dynamism, and the need for automatic PDF report generation decrease overall satisfaction, indicating the system requires interface refinement.
+
+**Key Improvements Based on User Recommendations**
+* **UI and Constant Navigation:** Redesign the main menu (navbar) to be responsive, larger, and fixed (sticky) on the screen. Incorporate a visible button for report generation and basic navigation controls (back-to-home arrow).
+* **Data Visualization Clarity:** Restructure statistical charts by adding labels to axes (specifying if they are hours or minutes) and modifying the occupancy color palette (replacing multiple "shades of red" with a traffic-light system: green, yellow, red).
+
+**Prioritized Recommendations for Future Iterations**
+
+**Must Have:**
+* Resolve API consumption limits (tokens) when generating reports.
+* Repair the "Contact Support" button.
+* Label all chart axes and correct the color scale representing occupancy.
+* Fix the navigation menu (navbar) so it does not disappear when scrolling.
+
+**Should Have:**
+* Redesign the "Generate Report" button to be visible and intuitive.
+* Implement automatic alerts (e.g., vehicles with "Pico y Placa" or blocked entrances).
+
+**Could Have:**
+* Integrate a satellite image or map of the EAFIT campus to locate parking lots.
+* Add a new chart showing occupancy projections based on peak hours.
+* Create a visually distinct zone specifically for motorcycles in mixed parking lots (such as "Idiomas").
+* Correct the "wait time" logic so it does not penalize the first user in line.
+
+**Won't Have:**
+* Conversational AI modules will remain out of scope, as the focus must stay strictly on real-time monitoring and reporting.
+
+# 📌 5 Project Management
+### 5.1. Project Backlog and Issue Tracking
+Each requirement identified during the usability tests has been documented as a functional User Story, including its respective acceptance criteria, Gherkin scenarios, and priority.
+To provide full visibility into the current progress of **Parking EAFIT**, we have enabled a public link where all active tasks, those in progress, and the technical debt for future iterations can be audited in real-time.
+* **Project Backlog Link:** https://github.com/users/Nandez117/projects/3/views/1
+> **Note:** The screenshots provided in this document reflect the state of the repository as of the latest Sprint review. For the most up-to-date task distribution and technical discussions, please refer to the live link provided above.
+
+
 ### 5.2
 ### 5.3. Retrospective
 
