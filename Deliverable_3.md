@@ -896,6 +896,7 @@ To provide full visibility into the current progress of **Parking EAFIT**, we ha
 * **Project Backlog Link:** https://github.com/users/Nandez117/projects/3/views/1
 > **Note:** The screenshots provided in this document reflect the state of the repository as of the latest Sprint review. For the most up-to-date task distribution and technical discussions, please refer to the live link provided above.
 
+<img width="1356" height="815" alt="image" src="https://github.com/user-attachments/assets/42a62fe9-b346-4a18-8813-0072698d5695" />
 
 ### 5.2
 ### 5.3. Retrospective
