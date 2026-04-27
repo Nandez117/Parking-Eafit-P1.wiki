@@ -1,6 +1,6 @@
 # 📌 1. Diagrams
 1.1 DEPLOYMENT DIAGRAM
-<img width="3025" height="1130" alt="image" src="https://github.com/user-attachments/assets/3a444ede-112a-4818-a811-ba4092c0cfbb" />
+<img width="1203" height="476" alt="image" src="https://github.com/user-attachments/assets/f9eded6a-6d76-44b0-bdf4-8ef4d85020c1" />
 https://mermaid.ai/d/e7ff0f44-c2a3-4bca-a602-50d479cd38ea
 
 ### Technical Specification
