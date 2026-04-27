@@ -830,6 +830,9 @@ They quickly identified availability in Engineering. They expressed that manual 
 **Observations and Difficulties Encountered:**
 The chart axes generated confusion as they didn't know if the times were in minutes or hours. Having trouble finding the reporting area, they suggested adding a specific and more visible button to download the PDF. They recommended adding a back arrow, using more representative colors, and placing a satellite image to guide users who do not frequent the university parking lots.
 
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e449087-205e-4c09-8978-5dfb5096db11" />
+
+
 ### 4.13 Results Analysis
 
 **Comparative User Analysis**
