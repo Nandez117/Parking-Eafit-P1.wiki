@@ -73,7 +73,17 @@ The architecture diagram is divided into four main nodes or environments, which 
 * **`IValidation`**: This connects the Auth Manager with the EAFIT SSO. Our system uses this interface to ask the university's server if the student's or employee's login details are correct.
 
 
-### 1.3
+### 1.3 DATA MODEL
+
+<img width="651" height="477" alt="image" src="https://github.com/user-attachments/assets/8f030ae0-8ecd-4d24-83b0-3b83e598bd23" />
+
+| Entity | Description | Key Role | Technical Constraints & Relationships |
+| :--- | :--- | :--- | :--- |
+| **ParkingLot** | Main entity grouping the parking spaces (cells). | Primary entry point for occupancy queries via `idParkingLot`. | **PK:** `idParkingLot`. Fields (`name`, `location`, `total_spaces`) must be `NOT NULL`. Has a **1:N** relationship with `ParkingSpace`. |
+| **ParkingSpace** | Weak entity dependent on a specific `ParkingLot`. | Stores real-time status for high-speed availability lookups. | **PK:** `idParkingSpace`. **FK:** `parkingLot_id`. Status is constrained to specific values (e.g., 0=Available, 1=Occupied) and `NOT NULL`. |
+| **AdminUser** | Independent entity for logistics/security staff. | Manages sessions; uses `password` (hashed) for security. | **PK:** `idAdminUser`. The `username` field must be `UNIQUE` and `NOT NULL` to prevent login errors. |
+| **StatusUpdate** | Transactional/Bridge entity for auditing. | Connects `ParkingSpace` and `AdminUser` to create an immutable operational log. | **PK:** `idStatusUpdate`. **FKs:** `space_id` and `admin_id`. Automatically records the timestamp (`updated_at`) for every change. |
+
 
 # 📌 2. Corporate Identity Manual - Parking EAFIT
 
