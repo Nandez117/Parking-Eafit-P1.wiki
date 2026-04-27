@@ -898,7 +898,21 @@ To provide full visibility into the current progress of **Parking EAFIT**, we ha
 
 <img width="1356" height="815" alt="image" src="https://github.com/user-attachments/assets/42a62fe9-b346-4a18-8813-0072698d5695" />
 
-### 5.2
+### 5.2 Weekly Meetings (Agile Ceremonies)
+In this section, we document our agile ceremonies to track the Sprint. To keep detailed control and meet the delivery requirements, we divided our record into two parts:
+
+1. General Record (Excel): We document the group meetings, attendance, key milestones, and general team planning.
+* https://eafit-my.sharepoint.com/:x:/g/personal/iocampos1_eafit_edu_co/IQDOBbCrW3gCRoMfEtMsT5EYAYS5_7WXaLQmokNyXSdvklo?e=ONxiE7
+
+2. Individual Tracking (Google Forms): We implemented a method for individual reports. Using a form, each team member reports their specific work every week by answering the key questions of the agile methodology.
+* Link: https://docs.google.com/forms/d/e/1FAIpQLSdQx44ukiSuushv-XvOhvdhrNc6VQUBqKy-tS4T9lb_IT9MAw/viewform
+* Excel: https://docs.google.com/spreadsheets/d/1NhtxMmWTjx14tjRPRYg6NSXTGcEtpwG7z0YfmnWqjuI/edit?usp=sharing
+
+<img width="775" height="421" alt="image" src="https://github.com/user-attachments/assets/8a248137-713e-4e4b-8360-232a85194598" />
+
+<img width="525" height="611" alt="image" src="https://github.com/user-attachments/assets/6d40434b-5637-4a58-a786-07eafb0892f9" />
+
+
 ### 5.3. Retrospective
 
 Based on the feedback and observations gathered from user testing (User 1 and User 2), we have identified key areas of success, features to implement, and bottlenecks to resolve in our upcoming sprints.
